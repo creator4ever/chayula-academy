@@ -25,7 +25,7 @@
 
 ## 문의
 
-질문은 최신 영상의 댓글로 남겨 주세요. 메일은 [eruthtodio@gmail.com](mailto:eruthtodio@gmail.com)입니다.
+질문은 최신 영상의 댓글로 남겨 주세요. 메일은 [eruthtodio@gmail.com](mailto:eruthtodio@gmail.com)입니다. 후원은 [toon.at/donate/eruth](https://toon.at/donate/eruth)에서 받습니다.
 
 ## 출처와 권리
 
