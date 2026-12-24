@@ -1,0 +1,37 @@
+# 게시판의 최신 공지 3개 제목을 notice.json 에 적어 둔다. 첫 화면은 이 파일만 읽으므로 방문자가 늘어도 게시판 DB 를 읽지 않는다.
+name: 공지 제목 가져오기
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency: notice
+jobs:
+  notice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: 공지 읽기
+        run: |
+          set -euo pipefail
+          key=$(grep -oP "apiKey:'\K[^']+" board/config.js)
+          curl -fsS --retry 3 -H 'content-type: application/json' "https://firestore.googleapis.com/v1/projects/poe2board/databases/(default)/documents:runQuery?key=$key" \
+            -d '{"structuredQuery":{"from":[{"collectionId":"posts"}],"select":{"fields":[{"fieldPath":"title"}]},"orderBy":[{"field":{"fieldPath":"by.notice"},"direction":"DESCENDING"}],"limit":3}}' \
+            | jq -c 'map(select(.document) | [(.document.name | split("/") | last), .document.fields.title.stringValue])' > /tmp/notice.json
+          jq -e 'type == "array"' /tmp/notice.json > /dev/null
+          mv /tmp/notice.json notice.json
+      - name: 달라졌을 때만 올리기
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -z "$(git status --porcelain notice.json)" ]; then echo "바뀐 공지가 없습니다"; exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add notice.json
+          git commit -m '공지 제목 갱신'
+          git pull --rebase -q
+          git push
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
