@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: '13,43 * * * *'
   workflow_dispatch:
+  # 디렉터 구글 계정의 게시판 알림 코드가 공지가 바뀌었을 때 부른다.
+  repository_dispatch:
+    types: [notice]
 permissions:
   contents: write
 concurrency: notice
