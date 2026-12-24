@@ -1,0 +1,38 @@
+// 방문 통계(Google 애널리틱스). 공개 사이트에서만 불러온다. 관리 페이지와 claude.ai 에서는 세지 않는다.
+// 하단의 "방문 집계에서 빼기"([data-stat])를 누르면 이 브라우저의 방문은 세지 않는다.
+(() => {
+  const ID = 'G-6Z0KLW9Z78', en = document.documentElement.lang === 'en', board = location.pathname.includes('/board/');
+  let off = false;
+  try { off = localStorage.nostat === '1' } catch {}
+  const label = () => document.querySelectorAll('[data-stat]').forEach(b => {
+    b.hidden = false;
+    b.textContent = off ? (en ? 'Count my visits' : '방문 다시 집계하기') : (en ? 'Do not count my visits' : '방문 집계에서 빼기');
+  });
+  document.addEventListener('click', ev => {
+    if (!ev.target.closest('[data-stat]')) return;
+    off = !off;
+    try { off ? localStorage.nostat = '1' : delete localStorage.nostat } catch {}
+    window['ga-disable-' + ID] = off;
+    label();
+    if (!off) start();
+  });
+  let on = false;
+  const gtag = function () { dataLayer.push(arguments) };
+  // 어느 탭을 보는지. 게시판의 글 주소는 보내지 않는다.
+  const tab = () => { if (on && !off && !board) gtag('event', 'tab_view', { tab: location.hash.slice(1).split('-')[0] || 'set' }) };
+  const start = () => {
+    if (on) return;
+    on = true;
+    window.dataLayer = window.dataLayer || [];
+    gtag('js', new Date());
+    gtag('config', ID, { page_location: location.origin + location.pathname + location.search, allow_google_signals: false, allow_ad_personalization_signals: false, content_group: board ? 'board' : en ? 'en' : 'ko', ...(board && { page_title: '게시판' }) });
+    const s = document.createElement('script');
+    s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + ID;
+    document.head.append(s);
+    tab();
+  };
+  window['ga-disable-' + ID] = off;
+  label();
+  if (!off) start();
+  addEventListener('hashchange', tab);
+})();
