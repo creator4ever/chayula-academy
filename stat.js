@@ -1,12 +1,13 @@
 // 방문 통계(Google 애널리틱스). 공개 사이트에서만 불러온다. 관리 페이지와 claude.ai 에서는 세지 않는다.
 // 하단의 "방문 집계에서 빼기"([data-stat])를 누르면 이 브라우저의 방문은 세지 않는다.
 (() => {
-  const ID = 'G-6Z0KLW9Z78', en = document.documentElement.lang === 'en', board = location.pathname.includes('/board/');
+  const ID = 'G-6Z0KLW9Z78', lc = document.documentElement.lang.slice(0, 2), board = location.pathname.includes('/board/');
+  const [ON, OFF] = { en: ['Count my visits', 'Do not count my visits'], zh: ['重新統計我的訪問', '不要統計我的訪問'], ja: ['自分の訪問を集計する', '自分の訪問を集計しない'], th: ['นับการเข้าชมของฉัน', 'ไม่ต้องนับการเข้าชมของฉัน'] }[lc] || ['방문 다시 집계하기', '방문 집계에서 빼기'];
   let off = false;
   try { off = localStorage.nostat === '1' } catch {}
   const label = () => document.querySelectorAll('[data-stat]').forEach(b => {
     b.hidden = false;
-    b.textContent = off ? (en ? 'Count my visits' : '방문 다시 집계하기') : (en ? 'Do not count my visits' : '방문 집계에서 빼기');
+    b.textContent = off ? ON : OFF;
   });
   document.addEventListener('click', ev => {
     if (!ev.target.closest('[data-stat]')) return;
@@ -29,7 +30,7 @@
     gtag('consent', 'default', { ...no, analytics_storage: 'granted' });
     gtag('consent', 'default', { ...no, analytics_storage: 'denied', region: 'AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE IS LI NO GB CH TH'.split(' ') });
     gtag('js', new Date());
-    gtag('config', ID, { page_location: location.origin + location.pathname + location.search, allow_google_signals: false, allow_ad_personalization_signals: false, content_group: board ? 'board' : en ? 'en' : 'ko', ...(board && { page_title: '게시판' }) });
+    gtag('config', ID, { page_location: location.origin + location.pathname + location.search, allow_google_signals: false, allow_ad_personalization_signals: false, content_group: board ? 'board' : lc, ...(board && { page_title: '게시판' }) });
     const s = document.createElement('script');
     s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + ID;
     document.head.append(s);
