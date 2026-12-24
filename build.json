@@ -291,16 +291,12 @@
         ],
         "s": [
          [
-          "1671376347"
+          "skill.triggered_thunderous_impact",
+          19
          ],
          [
-          "3261801346"
-         ]
-        ],
-        "n": [
-         [
-          "skill.triggered_thunderous_impact",
-          20
+          "1671376347",
+          40
          ]
         ]
        }
@@ -1688,6 +1684,10 @@
        [
         "skill.triggered_thunderous_impact",
         20
+       ],
+       [
+        "1671376347",
+        40
        ]
       ]
      }
@@ -1710,14 +1710,10 @@
       [
        "skill.triggered_thunderous_impact",
        19
-      ]
-     ],
-     "n": [
-      [
-       "3261801346"
       ],
       [
-       "1671376347"
+       "1671376347",
+       40
       ]
      ]
     }
