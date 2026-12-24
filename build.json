@@ -1838,18 +1838,10 @@
         "9187492",
         2
        ],
-       {
-        "or": [
-         [
-          "implicit.stat_9187492",
-          1
-         ],
-         [
-          "enchant.stat_9187492",
-          1
-         ]
-        ]
-       }
+       [
+        "enchant.stat_9187492",
+        1
+       ]
       ]
      }
     ]
@@ -1869,23 +1861,16 @@
       [
        "9187492",
        2
-      ],
-      {
-       "or": [
-        [
-         "pseudo.pseudo_total_elemental_resistance",
-         1
-        ],
-        [
-         "explicit.stat_707457662"
-        ],
-        [
-         "explicit.stat_669069897"
-        ]
-       ]
-      }
+      ]
      ],
      "n": [
+      [
+       "pseudo.pseudo_total_elemental_resistance",
+       1
+      ],
+      [
+       "707457662"
+      ],
       [
        "3299347043"
       ]
@@ -2001,48 +1986,26 @@
       "cat": "accessory.ring",
       "r": "rare",
       "s": [
-       {
-        "or": [
-         [
-          "explicit.stat_3917489142"
-         ],
-         [
-          "implicit.stat_3917489142"
-         ],
-         [
-          "fractured.stat_3917489142"
-         ]
-        ]
-       },
-       {
-        "or": [
-         [
-          "explicit.stat_681332047"
-         ],
-         [
-          "crafted.stat_681332047"
-         ],
-         [
-          "fractured.stat_681332047"
-         ]
-        ]
-       },
-       {
-        "or": [
-         [
-          "pseudo.pseudo_total_strength",
-          1
-         ],
-         [
-          "pseudo.pseudo_total_dexterity",
-          1
-         ],
-         [
-          "pseudo.pseudo_total_intelligence",
-          1
-         ]
-        ]
-       }
+       [
+        "3917489142"
+       ],
+       [
+        "crafted.stat_681332047"
+       ]
+      ],
+      "n": [
+       [
+        "pseudo.pseudo_total_strength",
+        1
+       ],
+       [
+        "pseudo.pseudo_total_dexterity",
+        1
+       ],
+       [
+        "pseudo.pseudo_total_intelligence",
+        1
+       ]
       ]
      }
     ]
@@ -2067,7 +2030,7 @@
      ],
      "n": [
       [
-       "explicit.stat_669069897"
+       "707457662"
       ],
       [
        "2144192055"
@@ -2119,19 +2082,17 @@
        [
         "explicit.stat_264262054|3"
        ],
-       {
-        "or": [
-         [
-          "explicit.stat_264262054|5"
-         ],
-         [
-          "explicit.stat_264262054|7"
-         ]
-        ]
-       },
        [
         "explicit.stat_3874491706",
         45
+       ]
+      ],
+      "n": [
+       [
+        "explicit.stat_264262054|5"
+       ],
+       [
+        "explicit.stat_264262054|7"
        ]
       ]
      },
