@@ -11,6 +11,7 @@
 /* 색은 여기서만 고친다. 첫 줄은 다크, 둘째 줄은 라이트. 패시브 트리와 아이템 설명 상자는 라이트에서도 다크 색을 쓴다. */
 :root,.tw,#itip{color-scheme:dark;--bg:#0f1011;--p:#17191a;--p2:#1f2223;--l:#303435;--ink:#dfe1df;--dim:#9a9f9f;--gold:#d8b878;--uniq:#dd8047;--rare:#ece27a;--magic:#9c9cff;--jewel:#9c9cff;--gem:#3fc4b8;--ok:#7fc46b;--w0:#d9cda8;--w1:#ff4a3d;--w2:#27c0ff;--on:#16130b;--onw:#06090b;--b2:#50565a;--b3:#6b7276;--top:#0a0b0b;--hi:#fff;--t2:#c3c7c5;--t3:#b4b9b7;--deep:#131516;--tag:#0b0d0d;--nice:#b9b9d6;--ib:#d8b8781f;--it:#ffd98a;--warn:#2a2414;--bad:#ff9c8f;--gl:#4b4334;--oil:#d9b3ff}
 :root[data-skin=light]{color-scheme:light;--bg:#eceff0;--p:#fff;--p2:#f1f3f4;--l:#d2d8da;--ink:#1c2021;--dim:#5b6467;--gold:#80590f;--uniq:#a3470e;--rare:#6e6000;--magic:#4646c2;--jewel:#4646c2;--gem:#08736a;--ok:#2c731b;--w0:#6a6049;--w1:#c5281b;--w2:#0a6d9e;--on:#fff;--onw:#fff;--b2:#98a2a5;--b3:#7f898c;--top:#fff;--hi:#0f1213;--t2:#3a4143;--t3:#454d4f;--deep:#f6f8f8;--tag:#f3f5f6;--nice:#4a4a86;--ib:#fcecc0;--it:#6b4300;--warn:#fdf1cf;--bad:#b3261e;--gl:#cbbd99;--oil:#7434b8}
+/* 테마를 바꿀 때 화면이 서서히 섞인다. */::view-transition{pointer-events:none}::view-transition-old(root),::view-transition-new(root){animation-duration:1s;animation-timing-function:ease-in-out}
 .tw,#itip{color:var(--ink)}.doll button,.mi,.icr .iw{--dim:#9a9f9f;--ok:#7fc46b}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.55 "Noto Sans KR","Malgun Gothic","Apple SD Gothic Neo",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
@@ -146,7 +147,7 @@ table.st thead{display:none}table.st,table.st tbody,table.st tr,table.st td,tabl
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],e=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const store=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch{return null}};
 {const r=document.documentElement,b=document.getElementById('skin'),set=v=>{if(v=='light')r.dataset.skin=v;else delete r.dataset.skin;b.title=v=='light'?'Switch to dark theme':'Switch to light theme';b.setAttribute('aria-label',b.title)},read=()=>{try{return localStorage.getItem('skin')}catch{return r.dataset.skin}};
- set(r.dataset.skin);b.addEventListener('click',()=>{const v=r.dataset.skin=='light'?'dark':'light';set(v);try{localStorage.setItem('skin',v)}catch{}});addEventListener('storage',v=>v.key=='skin'&&set(v.newValue));addEventListener('pageshow',v=>v.persisted&&set(read()))}
+ set(r.dataset.skin);b.addEventListener('click',()=>{if(b.run)return;const v=r.dataset.skin=='light'?'dark':'light';if(document.startViewTransition){const t=document.startViewTransition(()=>set(v));b.run=1;t.ready.catch(()=>{});t.finished.finally(()=>b.run=0)}else set(v);try{localStorage.setItem('skin',v)}catch{}});addEventListener('storage',v=>v.key=='skin'&&set(v.newValue));addEventListener('pageshow',v=>v.persisted&&set(read()))}
 const ul=(a,c)=>`<ul class="${c||''}">${a.map(x=>`<li>${e(x)}</li>`).join('')}</ul>`;
 const mmss=t=>`${t/60|0}:${String(t%60).padStart(2,'0')}`,md=d=>['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][d.slice(5,7)-1]+' '+ +d.slice(8);
 const TABS=[['set','Build'],['road','Progression'],['tips','Tips'],['changes','Changes'],['faq','FAQ'],['video','Videos']];
