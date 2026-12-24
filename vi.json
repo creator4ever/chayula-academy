@@ -589,7 +589,6 @@
 "장갑이 너무 비싸요.": "Găng tay đắt quá.",
 "에너지 보호막과 회피 수치를 낮춰서 검색하면 가격이 많이 내려갑니다.": "Hạ chỉ số Energy Shield và Evasion khi tìm là giá giảm nhiều.",
 "룬은 뭘 박나요?": "Dùng rune nào?",
-"무기는 지콰니의 진동 영혼 핵과 페룰의 사냥의 룬, 비싸면 사카왈의 하늘의 룬입니다. 장갑은 테인 그라넬의 숙련의 룬(비-피해 상태 이상의 강도), 투구와 장화는 부족한 저항을 채우세요.": "Vũ khí dùng Jiquani's Soul Core of Quaking và Farrul's Rune of the Hunt, hoặc Saqawal's Rune of the Sky nếu hai cái đó quá đắt. Găng tay dùng Thane Grannell's Rune of Mastery (Magnitude of Non-Damaging Ailments). Mũ và giày thì bù Resistance còn thiếu.",
 "번개 피해는 아예 의미가 없나요?": "Lightning Damage hoàn toàn vô dụng à?",
 "조금은 오릅니다. 냉기 피해의 절반쯤 되는 효율이고, 원소 피해보다도 낮습니다.": "Có giúp một chút. Hiệu quả chỉ bằng khoảng một nửa Cold Damage, và cũng kém Elemental Damage.",
 "창백한 군주 주얼은 어떤가요?": "Còn jewel Pale Sovereign's Demand thì sao?",
@@ -867,5 +866,15 @@
 "중복된 마법사의 유산 하나당 모든 마법사의 유산 효과 25~50% 증가": "All Mage's Legacies have 25-50% increased effect per duplicate Mage's Legacy you have",
 "근접 스킬 +4 · 초당 1.7 이상 · 원소 피해 80% 이상": "+4 Melee Skills · 1.7+ APS · 80%+ Elemental Damage",
 "회피의 #%와 동일한 튕겨내기 평점 획득": "Gain Deflection Rating equal to #% of Evasion Rating",
-"심연의 소진의 영향을 받는 적 처치 시 #% 확률로 3초 동안 맹공 획득": "#% chance to gain Onslaught for 3 seconds when you kill an enemy affected by Abyssal Wasting"
+"심연의 소진의 영향을 받는 적 처치 시 #% 확률로 3초 동안 맹공 획득": "#% chance to gain Onslaught for 3 seconds when you kill an enemy affected by Abyssal Wasting",
+"테크로드의 응시": "Tecrod's Gaze",
+"이쉬타의 우상": "Idol of Eeshta",
+"테크로드의 응시(생명력 소모 효율 25% 증가, 약 22딥)를 먼저 씁니다. 메드베드의 살상을 쓸 때 나가는 생명력을 줄여 줍니다. 비싸면 테인 그라넬의 숙련의 룬(비-피해 상태 이상의 강도 30%)을 씁니다.": "Ưu tiên Tecrod's Gaze (25% increased Life Cost Efficiency, khoảng 22 div). Nó giảm lượng Life mất khi dùng Medved's Felling. Nếu quá đắt, dùng Thane Grannell's Rune of Mastery (30% increased Magnitude of Non-Damaging Ailments you inflict).",
+"이쉬타의 우상, 부족한 저항 룬. 메드베드를 쓴다면 이쉬타의 우상이 필수입니다.": "Idol of Eeshta, và rune cho Resistance còn thiếu. Nếu dùng Medved's Felling thì bắt buộc phải có Idol of Eeshta.",
+"무기는 지콰니의 진동 영혼 핵과 페룰의 사냥의 룬, 비싸면 사카왈의 하늘의 룬입니다. 장갑은 테인 그라넬의 숙련의 룬(비-피해 상태 이상의 강도)이고, 고자본이면 테크로드의 응시(생명력 소모 효율)를 먼저 씁니다. 메드베드의 살상을 쓴다면 투구에 이쉬타의 우상(소모 효율)을 꼭 넣으세요. 남는 홈과 장화는 부족한 저항을 채우세요.": "Vũ khí dùng Jiquani's Soul Core of Quaking và Farrul's Rune of the Hunt, hoặc Saqawal's Rune of the Sky nếu hai cái đó quá đắt. Găng tay dùng Thane Grannell's Rune of Mastery (Magnitude of Non-Damaging Ailments), ngân sách cao thì ưu tiên Tecrod's Gaze (Life Cost Efficiency). Nếu dùng Medved's Felling, nhất định phải gắn Idol of Eeshta (Cost Efficiency) vào mũ. Socket còn lại và giày thì bù Resistance còn thiếu.",
+"고자본 장갑 룬": "Rune găng tay ngân sách cao",
+"메드베드의 살상을 쓸 때 나가는 생명력을 줄여 줍니다. 비싸면 테인 그라넬의 숙련의 룬을 그대로 써도 됩니다.": "Giảm lượng Life mất khi dùng Medved's Felling. Nếu quá đắt, cứ giữ Thane Grannell's Rune of Mastery.",
+"투구 룬": "Rune mũ",
+"이쉬타의 우상 + 부족한 저항 룬": "Idol of Eeshta + rune cho Resistance còn thiếu",
+"소모 효율이 15% 증가합니다. 메드베드의 살상을 쓴다면 필수입니다.": "Cho 15% increased Cost Efficiency. Bắt buộc nếu dùng Medved's Felling."
 }

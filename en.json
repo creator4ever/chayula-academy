@@ -570,7 +570,6 @@
 "장갑이 너무 비싸요.": "The gloves are too expensive.",
 "에너지 보호막과 회피 수치를 낮춰서 검색하면 가격이 많이 내려갑니다.": "Lower the Energy Shield and Evasion values in your search and the price drops a lot.",
 "룬은 뭘 박나요?": "Which runes do I use?",
-"무기는 지콰니의 진동 영혼 핵과 페룰의 사냥의 룬, 비싸면 사카왈의 하늘의 룬입니다. 장갑은 테인 그라넬의 숙련의 룬(비-피해 상태 이상의 강도), 투구와 장화는 부족한 저항을 채우세요.": "For the weapon, Jiquani's Soul Core of Quaking and Farrul's Rune of the Hunt, or Saqawal's Rune of the Sky if those are too expensive. For gloves, Thane Grannell's Rune of Mastery (Magnitude of Non-Damaging Ailments). In your helmet and boots, fill the Resistances you are missing.",
 "번개 피해는 아예 의미가 없나요?": "Is Lightning Damage completely useless?",
 "조금은 오릅니다. 냉기 피해의 절반쯤 되는 효율이고, 원소 피해보다도 낮습니다.": "It helps a little. It is about half as efficient as Cold Damage, and also worse than Elemental Damage.",
 "창백한 군주 주얼은 어떤가요?": "What about the Pale Sovereign's Demand jewel?",
@@ -867,5 +866,15 @@
 "축성은 근접 스킬 레벨만 바꾸는 게 아닙니다. 원소 피해, 공격 속도 같은 다른 옵션 수치도 각각 오르거나 내립니다.": "Sanctification does not change only the Melee Skill level. Other values such as Elemental Damage and Attack Speed also go up or down, each on its own.",
 "육척봉값을 빼고 7번까지 약 0.3딥. 상위 대신 완벽한 엑잘티드 오브를 2개 쓰면 약 5딥이 더 듭니다(하나에 약 2.5딥). 축성 도박은 한 번에 약 1.5딥입니다. PoE2DB 시세 기준입니다.": "Not counting the Quarterstaff, about 0.3 div up to step 7. Using 2 Perfect Exalted Orbs instead of Greater ones adds about 5 div (about 2.5 div each). The Sanctification gamble is about 1.5 div per try. Based on PoE2DB prices.",
 "아모르 만드라고라의 유산, 퀴폴라틀의 영혼 핵. 유산은 격노 20을 쓸 때마다 드루이드의 기량을 주고, 기량은 중첩당 스킬 속도 10%, 최대 3중첩입니다.": "Legacy of Amor Mandragora, Soul Core of Quipolatl. The Legacy gives Druidic Prowess for every 20 Rage spent, and Druidic Prowess gives 10% Skill Speed per stack, up to 3 stacks.",
-"아모르 만드라고라의 유산은 거래소에서 살 수 있습니다. 직접 추출하기보다 사는 쪽이 쌉니다.": "You can buy Legacy of Amor Mandragora on trade. It is cheaper than extracting it yourself."
+"아모르 만드라고라의 유산은 거래소에서 살 수 있습니다. 직접 추출하기보다 사는 쪽이 쌉니다.": "You can buy Legacy of Amor Mandragora on trade. It is cheaper than extracting it yourself.",
+"테크로드의 응시": "Tecrod's Gaze",
+"이쉬타의 우상": "Idol of Eeshta",
+"테크로드의 응시(생명력 소모 효율 25% 증가, 약 22딥)를 먼저 씁니다. 메드베드의 살상을 쓸 때 나가는 생명력을 줄여 줍니다. 비싸면 테인 그라넬의 숙련의 룬(비-피해 상태 이상의 강도 30%)을 씁니다.": "Tecrod's Gaze first (25% increased Life Cost Efficiency, about 22 div). It lowers the Life you spend when using Medved's Felling. If it is too expensive, use Thane Grannell's Rune of Mastery (30% increased Magnitude of Non-Damaging Ailments you inflict).",
+"이쉬타의 우상, 부족한 저항 룬. 메드베드를 쓴다면 이쉬타의 우상이 필수입니다.": "Idol of Eeshta, then runes for whatever Resistance you are missing. If you use Medved's Felling, Idol of Eeshta is a must.",
+"무기는 지콰니의 진동 영혼 핵과 페룰의 사냥의 룬, 비싸면 사카왈의 하늘의 룬입니다. 장갑은 테인 그라넬의 숙련의 룬(비-피해 상태 이상의 강도)이고, 고자본이면 테크로드의 응시(생명력 소모 효율)를 먼저 씁니다. 메드베드의 살상을 쓴다면 투구에 이쉬타의 우상(소모 효율)을 꼭 넣으세요. 남는 홈과 장화는 부족한 저항을 채우세요.": "For the weapon, Jiquani's Soul Core of Quaking and Farrul's Rune of the Hunt, or Saqawal's Rune of the Sky if those are too expensive. For gloves, Thane Grannell's Rune of Mastery (Magnitude of Non-Damaging Ailments), and on High Budget, Tecrod's Gaze first (Life Cost Efficiency). If you use Medved's Felling, always put Idol of Eeshta (Cost Efficiency) in your helmet. In the remaining sockets and your boots, fill the Resistances you are missing.",
+"고자본 장갑 룬": "High Budget gloves rune",
+"메드베드의 살상을 쓸 때 나가는 생명력을 줄여 줍니다. 비싸면 테인 그라넬의 숙련의 룬을 그대로 써도 됩니다.": "It lowers the Life you spend when using Medved's Felling. If it is too expensive, you can keep Thane Grannell's Rune of Mastery.",
+"투구 룬": "Helmet rune",
+"이쉬타의 우상 + 부족한 저항 룬": "Idol of Eeshta + runes for whatever Resistance you are missing",
+"소모 효율이 15% 증가합니다. 메드베드의 살상을 쓴다면 필수입니다.": "Gives 15% increased Cost Efficiency. A must if you use Medved's Felling."
 }
