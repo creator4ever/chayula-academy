@@ -828,5 +828,9 @@
 "공격 스킬의 원소 피해가 뜰 확률은 PoE2DB 가중치로 계산하면 3번에서 약 11%, 5번까지 합쳐 약 23%입니다. 예시처럼 접두에 냉기 피해가 붙어 있는 육척봉 기준입니다.": "Going by the weights on PoE2DB, the chance to hit Elemental Damage with Attacks is about 11% in step 3 and about 23% in total through step 5. This is for a Quarterstaff that already has Cold Damage as a prefix, like the example.",
 "핏빛철은 바꿀 옵션에 모두 바른 다음 한 번에 재련하세요. 재련한 옵션은 분열 옵션이 되고, 분열 옵션이 있는 육척봉에는 핏빛철을 다시 바를 수 없습니다.": "Use Sanguine Iron on every modifier you want to change first, then Reforge once. Reforged modifiers become Fractured, and you cannot use Sanguine Iron again on a Quarterstaff with a Fractured modifier.",
 "핏빛철을 쓸 때 접두는 하나 비워 두는 게 좋습니다. 그 자리에 냉기 피해 + 동결 축적을 붙입니다. 접두가 이미 꽉 찼다면 하나는 핏빛철을 바르지 말고 남겨 두세요.": "When you use Sanguine Iron, it is better to leave one prefix open. That is where Cold Damage + Freeze Buildup goes. If the prefixes are already full, leave one of them without Sanguine Iron.",
-"육척봉값을 빼고 3번에서 바로 뜨면 약 3딥, 5번까지 가면 약 5.5딥. 대부분 완벽한 엑잘티드 오브값(하나에 약 2.5딥)입니다. 핏빛철은 하나에 약 0.9딥입니다.": "Not counting the Quarterstaff, about 3 div if you hit it in step 3, and about 5.5 div if you go to step 5. Most of that is the Perfect Exalted Orb (about 2.5 div each). Sanguine Iron is about 0.9 div each."
+"육척봉값을 빼고 3번에서 바로 뜨면 약 3딥, 5번까지 가면 약 5.5딥. 대부분 완벽한 엑잘티드 오브값(하나에 약 2.5딥)입니다. 핏빛철은 하나에 약 0.9딥입니다.": "Not counting the Quarterstaff, about 3 div if you hit it in step 3, and about 5.5 div if you go to step 5. Most of that is the Perfect Exalted Orb (about 2.5 div each). Sanguine Iron is about 0.9 div each.",
+"해독 호신부": "Antidote Charm",
+"생명력 플라스크": "Life Flask",
+"마나 플라스크": "Mana Flask",
+"살점 도가니 있을 시": "with Flesh Crucible"
 }

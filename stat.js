@@ -24,6 +24,10 @@
     if (on) return;
     on = true;
     window.dataLayer = window.dataLayer || [];
+    // 쿠키를 심기 전에 동의가 필요한 곳(유럽 경제 지역, 영국, 스위스, 태국)에서는 쿠키를 심지 않는다. 광고용 쿠키는 어디서나 끈다.
+    const no = { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' };
+    gtag('consent', 'default', { ...no, analytics_storage: 'granted' });
+    gtag('consent', 'default', { ...no, analytics_storage: 'denied', region: 'AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE IS LI NO GB CH TH'.split(' ') });
     gtag('js', new Date());
     gtag('config', ID, { page_location: location.origin + location.pathname + location.search, allow_google_signals: false, allow_ad_personalization_signals: false, content_group: board ? 'board' : en ? 'en' : 'ko', ...(board && { page_title: '게시판' }) });
     const s = document.createElement('script');
