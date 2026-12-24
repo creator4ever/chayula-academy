@@ -133,7 +133,7 @@ const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelecto
 const store=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch{return null}};
 const ul=(a,c)=>`<ul class="${c||''}">${a.map(x=>`<li>${e(x)}</li>`).join('')}</ul>`;
 const mmss=t=>`${t/60|0}:${String(t%60).padStart(2,'0')}`,md=d=>`${+d.slice(5,7)}월 ${+d.slice(8)}일`;
-const TABS=[['set','빌드'],['road','빌드업'],['changes','바뀐 점'],['faq','질문'],['video','영상']];
+const TABS=[['set','빌드'],['road','빌드업'],['changes','바뀐 점'],['faq','FAQ'],['video','영상']];
 // 게임 소지품창과 같은 자리 (왼쪽, 위, 너비, 높이 %)
 const POS={staff:[1,3,21,46],fury:[78,3,21,46],helmet:[39.5,1.5,21,22.5],body:[39.5,25.5,21,34.5],amulet:[63.5,22,11.5,12.5],ring1:[25,37,11.5,12.5],ring2:[63.5,37,11.5,12.5],gloves:[15,52,21,22.5],belt:[39.5,61.5,21,12.5],boots:[63.5,52,21,22.5],flask:[21,76.5,58,22],jewel:[86,60,12,14.5]};
 let D,C,vi=0,mode=store('mode')=='high'?'high':'low',open='',cat='전체',seen='',have=new Set((store('have')||'').split(',').filter(Boolean));
