@@ -6,7 +6,6 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
-  pages: write
 concurrency: notice
 jobs:
   notice:
@@ -24,8 +23,6 @@ jobs:
           jq -e 'type == "array"' /tmp/notice.json > /dev/null
           mv /tmp/notice.json notice.json
       - name: 달라졌을 때만 올리기
-        env:
-          GH_TOKEN: ${{ github.token }}
         run: |
           if [ -z "$(git status --porcelain notice.json)" ]; then echo "바뀐 공지가 없습니다"; exit 0; fi
           git config user.name 'github-actions[bot]'
@@ -34,4 +31,3 @@ jobs:
           git commit -m '공지 제목 갱신'
           git pull --rebase -q
           git push
-          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
