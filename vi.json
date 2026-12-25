@@ -682,7 +682,6 @@
  "좌측 강령술의 징조를 켭니다. 접미가 꽉 차 있고 접두가 비어 있으면 없어도 됩니다.": "Kích hoạt Omen of Sinistral Necromancy. Không cần nếu suffix đã đầy và prefix còn trống.",
  "보존된 턱뼈를 바릅니다.": "Dùng Preserved Jawbone.",
  "영혼의 우물에서 셋 중 \"냉기 피해 + 동결 축적\"을 고릅니다. 심연의 메아리의 징조가 있으면 고르기 전에 켭니다.": "Ở Well of Souls, chọn \"Cold Damage + Freeze Buildup\" trong ba lựa chọn. Nếu có Omen of Abyssal Echoes, kích hoạt trước khi chọn.",
- "접두가 3칸 다 차 있으면 접두 하나가 지워집니다. 공격 스킬 원소 피해가 지워질 수 있으니 빈칸이 있는 것을 고르세요.": "Nếu cả 3 prefix đều đầy, một dòng sẽ bị xóa. Bạn có thể mất Elemental Damage with Attacks, nên hãy chọn cây còn prefix trống.",
  "육척봉값을 빼고 한 번에 약 0.5딥. 좌측 강령술의 징조가 필요 없으면 0.1딥이 안 됩니다.": "Khoảng 0.5 div mỗi lần, chưa tính Quarterstaff. Chưa tới 0.1 div nếu không cần Omen of Sinistral Necromancy.",
  "마법 육척봉으로 근접 스킬 +5 육척봉 만들기 (운 필요)": "Craft Quarterstaff +5 Melee Skill từ Magic Quarterstaff (cần may mắn)",
  "운이 따라야 하는 제작 방법입니다. 성공하면 완제품 못지않은 육척봉이 나오지만, 실패하면 재료값이 날아갑니다. 확실하게 가려면 완제품을 사는 편이 낫습니다.": "Cách craft này cần may mắn. Thành công thì Quarterstaff không thua gì hàng hoàn chỉnh, thất bại thì mất tiền nguyên liệu. Muốn chắc chắn thì mua hàng hoàn chỉnh tốt hơn.",
@@ -1306,5 +1305,7 @@
  "소켓 2개 · 근접 +2 · 공격 속도 12% 이상 · 장착된 아이템의 효과 60%": "2 sockets · +2 Melee Skills · Attack Speed từ 12% · 60% effect of Socketed Items",
  "필수 옵션 세 가지만 맞으면 됩니다. 더 싸게 맞추려면 전투 에센스 제작 방법을 확인해주세요. 냉기 피해 + 동결 축적을 직접 붙이려면 노 타락, 노 축성, 노 훼손인 것을 사서 아래 제작 방법을 보세요.": "Chỉ cần đủ ba mod bắt buộc. Muốn rẻ hơn, hãy xem cách craft bằng Essence of Battle. Nếu muốn tự thêm Cold Damage + Freeze Buildup, hãy mua cây chưa Corrupted, Sanctified hay Desecrated rồi xem cách craft bên dưới.",
  "전투 에센스 제작 방법": "cách craft bằng Essence of Battle",
- "전투 에센스 제작 방법: 가성비 육척봉 (저자본)": "Cách craft bằng Essence of Battle: Quarterstaff giá rẻ (Ngân sách thấp)"
+ "전투 에센스 제작 방법: 가성비 육척봉 (저자본)": "Cách craft bằng Essence of Battle: Quarterstaff giá rẻ (Ngân sách thấp)",
+ "접두 3칸이 다 차 있으면 훼손할 때 접두 하나가 지워집니다. 그중에 공격 스킬의 원소 피해가 있으면 이 좋은 옵션이 날아갈 수 있습니다.": "Nếu cả 3 prefix đều đầy, khi Desecrate một dòng sẽ bị xóa. Nếu trong đó có Elemental Damage with Attacks, bạn có thể mất mod tốt này.",
+ "접두에 빈칸이 있으면 지워지는 옵션 없이 훼손 옵션을 확정으로 붙일 수 있습니다. 되도록 빈칸이 있는 것을 고르세요.": "Nếu còn prefix trống, bạn chắc chắn thêm được mod Desecrated mà không mất mod nào. Nếu được, hãy chọn cây còn prefix trống."
 }
