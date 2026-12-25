@@ -1281,5 +1281,11 @@
  "과대망상은 자유의 대가만 있으면 됩니다. 다른 할당은 없어도 됩니다. 서리의 파도 +2 분광기도 추천합니다. 희귀 주얼과 같은 자리라 둘 중 하나만 넣습니다.": "Megalomaniac chỉ cần có Price of Freedom. Các passive khác không quan trọng. Prism of Belief +2 Wave of Frost cũng đáng dùng. Nó dùng chung ô với Jewel Rare nên chỉ gắn một trong hai.",
  "원소 피해, 공격 속도, 상태 이상 강도를 챙깁니다. 서리의 파도 +2 분광기도 추천합니다. 희귀 주얼과 같은 자리라 둘 중 하나만 넣습니다.": "Lấy Elemental Damage, Attack Speed và Magnitude of Ailments. Prism of Belief +2 Wave of Frost cũng đáng dùng. Nó dùng chung ô với Jewel Rare nên chỉ gắn một trong hai.",
  "고자본 믿음의 분광기, 저자본 희귀 주얼 또는 서리의 파도 +2 분광기.": "Ngân sách cao: Prism of Belief. Ngân sách thấp: Jewel Rare hoặc Prism of Belief +2 Wave of Frost.",
- "고자본 믿음의 분광기, 저자본 희귀 주얼 또는 서리의 파도 +2 분광기. 서리의 파도 +3 분광기는 사재기로 값이 올랐습니다. 꼭 당장 사지 마시고 천천히 사세요.": "Ngân sách cao: Prism of Belief. Ngân sách thấp: Jewel Rare hoặc Prism of Belief +2 Wave of Frost. Prism of Belief +3 Wave of Frost đang tăng giá vì bị gom hàng. Đừng mua ngay, cứ từ từ mua."
+ "고자본 믿음의 분광기, 저자본 희귀 주얼 또는 서리의 파도 +2 분광기. 서리의 파도 +3 분광기는 사재기로 값이 올랐습니다. 꼭 당장 사지 마시고 천천히 사세요.": "Ngân sách cao: Prism of Belief. Ngân sách thấp: Jewel Rare hoặc Prism of Belief +2 Wave of Frost. Prism of Belief +3 Wave of Frost đang tăng giá vì bị gom hàng. Đừng mua ngay, cứ từ từ mua.",
+ "생명력, 마나 플라스크 + 호신부": "Life và Mana Flask + Charm",
+ "생명력 즉시 회복 · 마나 회복량": "Hồi Life tức thì · hồi Mana",
+ "메드베드의 살상이 생명력을 계속 깎아서 즉시 회복이 필요합니다. 호신부 슬롯이 남으면 점화 면역을 챙깁니다.": "Medved's Felling liên tục rút Life, nên cần Instant Recovery. Nếu còn dư Charm Slot, hãy lấy miễn nhiễm Ignite.",
+ "중독 면역 호신부, 은 호신부": "Charm miễn nhiễm Poison, Silver Charm",
+ "목걸이 할당이 전투 기량으로 바뀌어 호신부 슬롯이 하나 줄었습니다.": "Anoint dây chuyền đổi thành Combat Prowess nên bớt một Charm Slot.",
+ "예시: 초당 피해 약 629, 근접 스킬 +4, 초당 공격 횟수 1.72": "Ví dụ: khoảng 629 DPS, +4 Melee Skills, 1.72 Attacks per Second"
 }

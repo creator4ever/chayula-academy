@@ -1281,5 +1281,11 @@
  "과대망상은 자유의 대가만 있으면 됩니다. 다른 할당은 없어도 됩니다. 서리의 파도 +2 분광기도 추천합니다. 희귀 주얼과 같은 자리라 둘 중 하나만 넣습니다.": "Megalomaniac only needs Price of Freedom. The other allocated passives do not matter. Prism of Belief with +2 Wave of Frost is also recommended. It goes in the same socket as the Rare Jewel, so use only one of them.",
  "원소 피해, 공격 속도, 상태 이상 강도를 챙깁니다. 서리의 파도 +2 분광기도 추천합니다. 희귀 주얼과 같은 자리라 둘 중 하나만 넣습니다.": "Get Elemental Damage, Attack Speed and Magnitude of Ailments. Prism of Belief with +2 Wave of Frost is also recommended. It goes in the same socket as the Rare Jewel, so use only one of them.",
  "고자본 믿음의 분광기, 저자본 희귀 주얼 또는 서리의 파도 +2 분광기.": "Prism of Belief on High Budget, Rare Jewel or +2 Wave of Frost Prism of Belief on Low Budget.",
- "고자본 믿음의 분광기, 저자본 희귀 주얼 또는 서리의 파도 +2 분광기. 서리의 파도 +3 분광기는 사재기로 값이 올랐습니다. 꼭 당장 사지 마시고 천천히 사세요.": "Prism of Belief on High Budget, Rare Jewel or +2 Wave of Frost Prism of Belief on Low Budget. Prism of Belief with +3 Wave of Frost has gone up in price because people are hoarding it. Do not buy it right away. Take your time."
+ "고자본 믿음의 분광기, 저자본 희귀 주얼 또는 서리의 파도 +2 분광기. 서리의 파도 +3 분광기는 사재기로 값이 올랐습니다. 꼭 당장 사지 마시고 천천히 사세요.": "Prism of Belief on High Budget, Rare Jewel or +2 Wave of Frost Prism of Belief on Low Budget. Prism of Belief with +3 Wave of Frost has gone up in price because people are hoarding it. Do not buy it right away. Take your time.",
+ "생명력, 마나 플라스크 + 호신부": "Life and Mana Flasks + Charm",
+ "생명력 즉시 회복 · 마나 회복량": "Instant Life recovery · Mana recovery",
+ "메드베드의 살상이 생명력을 계속 깎아서 즉시 회복이 필요합니다. 호신부 슬롯이 남으면 점화 면역을 챙깁니다.": "Medved's Felling keeps draining your Life, so you need Instant Recovery. If you have a Charm Slot left, get Ignite immunity.",
+ "중독 면역 호신부, 은 호신부": "Poison immunity Charm, Silver Charm",
+ "목걸이 할당이 전투 기량으로 바뀌어 호신부 슬롯이 하나 줄었습니다.": "The amulet anoint is now Combat Prowess, so you have one less Charm Slot.",
+ "예시: 초당 피해 약 629, 근접 스킬 +4, 초당 공격 횟수 1.72": "Example: about 629 DPS, +4 Melee Skills, 1.72 Attacks per Second"
 }
