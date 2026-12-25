@@ -1290,8 +1290,6 @@
  "예시: 초당 피해 약 629, 근접 스킬 +4, 초당 공격 횟수 1.72": "Ví dụ: khoảng 629 DPS, +4 Melee Skills, 1.72 Attacks per Second",
  "완성품": "Đồ hoàn chỉnh",
  "가성비 재료": "Nguyên liệu giá rẻ",
- "필수 옵션 세 가지만 맞으면 됩니다. 더 싸게 맞추려면 가성비 재료를 사서 완벽한 전투의 에센스를 바르세요. 냉기 피해 + 동결 축적을 직접 붙이려면 노 타락, 노 축성, 노 훼손인 것을 삽니다. 순서는 아래 제작 방법에 있습니다.": "Chỉ cần đủ ba mod bắt buộc. Muốn rẻ hơn, hãy mua nguyên liệu giá rẻ rồi dùng Perfect Essence of Battle. Nếu muốn tự thêm Cold Damage + Freeze Buildup, hãy mua cây chưa Corrupted, Sanctified hay Desecrated. Các bước nằm ở phần cách craft bên dưới.",
- "완벽한 전투의 에센스로 가성비 육척봉 만들기 (저자본)": "Làm Quarterstaff giá rẻ bằng Perfect Essence of Battle (Ngân sách thấp)",
  "완성품이 비쌀 때 쓰는 방법입니다. 공격 스킬 원소 피해가 높은 육척봉을 사서 모든 공격 스킬 레벨 +3을 확정으로 붙입니다.": "Dùng khi đồ hoàn chỉnh quá đắt. Mua Quarterstaff có Elemental Damage with Attacks cao rồi thêm chắc chắn +3 to Level of all Attack Skills.",
  "초당 공격 횟수 1.65 이상, 초당 피해 400 이상, 공격 스킬의 원소 피해 100% 이상, 노 타락, 노 축성": "1.65+ Attacks per Second, DPS từ 400, 100%+ increased Elemental Damage with Attacks, chưa Corrupted, chưa Sanctified",
  "완벽한 전투의 에센스": "Perfect Essence of Battle",
@@ -1305,5 +1303,8 @@
  "접미가 공격 속도 하나뿐이면 우측 결정화의 징조를 켜지 마세요. 공격 속도가 지워집니다.": "Nếu suffix chỉ có Attack Speed, đừng kích hoạt Omen of Dextral Crystallisation. Attack Speed sẽ bị xóa.",
  "육척봉값을 빼고 한 번에 약 0.4딥. 우측 결정화의 징조를 쓰지 않으면 약 0.15딥입니다.": "Khoảng 0.4 div mỗi lần, chưa tính Quarterstaff. Khoảng 0.15 div nếu không dùng Omen of Dextral Crystallisation.",
  "공격 속도 12% 이상 (시리우스의 우상으로 오르는 몫은 빼고)": "Attack Speed từ 12% (không tính phần Idol of Sirrius cộng thêm)",
- "소켓 2개 · 근접 +2 · 공격 속도 12% 이상 · 장착된 아이템의 효과 60%": "2 sockets · +2 Melee Skills · Attack Speed từ 12% · 60% effect of Socketed Items"
+ "소켓 2개 · 근접 +2 · 공격 속도 12% 이상 · 장착된 아이템의 효과 60%": "2 sockets · +2 Melee Skills · Attack Speed từ 12% · 60% effect of Socketed Items",
+ "필수 옵션 세 가지만 맞으면 됩니다. 더 싸게 맞추려면 전투 에센스 제작 방법을 확인해주세요. 냉기 피해 + 동결 축적을 직접 붙이려면 노 타락, 노 축성, 노 훼손인 것을 사서 아래 제작 방법을 보세요.": "Chỉ cần đủ ba mod bắt buộc. Muốn rẻ hơn, hãy xem cách craft bằng Essence of Battle. Nếu muốn tự thêm Cold Damage + Freeze Buildup, hãy mua cây chưa Corrupted, Sanctified hay Desecrated rồi xem cách craft bên dưới.",
+ "전투 에센스 제작 방법": "cách craft bằng Essence of Battle",
+ "전투 에센스 제작 방법: 가성비 육척봉 (저자본)": "Cách craft bằng Essence of Battle: Quarterstaff giá rẻ (Ngân sách thấp)"
 }

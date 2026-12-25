@@ -1290,8 +1290,6 @@
  "예시: 초당 피해 약 629, 근접 스킬 +4, 초당 공격 횟수 1.72": "Example: about 629 DPS, +4 Melee Skills, 1.72 Attacks per Second",
  "완성품": "Finished item",
  "가성비 재료": "Budget base",
- "필수 옵션 세 가지만 맞으면 됩니다. 더 싸게 맞추려면 가성비 재료를 사서 완벽한 전투의 에센스를 바르세요. 냉기 피해 + 동결 축적을 직접 붙이려면 노 타락, 노 축성, 노 훼손인 것을 삽니다. 순서는 아래 제작 방법에 있습니다.": "The three required modifiers are all you need. For a cheaper option, buy a budget base and use a Perfect Essence of Battle on it. To add Cold Damage + Freeze Buildup yourself, buy one that is not Corrupted, Sanctified or Desecrated. The steps are in the crafting guides below.",
- "완벽한 전투의 에센스로 가성비 육척봉 만들기 (저자본)": "Make a budget Quarterstaff with Perfect Essence of Battle (Low Budget)",
  "완성품이 비쌀 때 쓰는 방법입니다. 공격 스킬 원소 피해가 높은 육척봉을 사서 모든 공격 스킬 레벨 +3을 확정으로 붙입니다.": "For when finished ones are too expensive. Buy a Quarterstaff with high Elemental Damage with Attacks and add a guaranteed +3 to Level of all Attack Skills.",
  "초당 공격 횟수 1.65 이상, 초당 피해 400 이상, 공격 스킬의 원소 피해 100% 이상, 노 타락, 노 축성": "1.65+ Attacks per Second, 400+ DPS, 100%+ increased Elemental Damage with Attacks, not Corrupted, not Sanctified",
  "완벽한 전투의 에센스": "Perfect Essence of Battle",
@@ -1305,5 +1303,8 @@
  "접미가 공격 속도 하나뿐이면 우측 결정화의 징조를 켜지 마세요. 공격 속도가 지워집니다.": "If Attack Speed is the only suffix, do not activate Omen of Dextral Crystallisation. Attack Speed would be removed.",
  "육척봉값을 빼고 한 번에 약 0.4딥. 우측 결정화의 징조를 쓰지 않으면 약 0.15딥입니다.": "About 0.4 div per attempt, not counting the Quarterstaff. About 0.15 div without Omen of Dextral Crystallisation.",
  "공격 속도 12% 이상 (시리우스의 우상으로 오르는 몫은 빼고)": "12%+ increased Attack Speed (not counting what Idol of Sirrius adds)",
- "소켓 2개 · 근접 +2 · 공격 속도 12% 이상 · 장착된 아이템의 효과 60%": "2 sockets · +2 Melee Skills · 12%+ Attack Speed · 60% effect of Socketed Items"
+ "소켓 2개 · 근접 +2 · 공격 속도 12% 이상 · 장착된 아이템의 효과 60%": "2 sockets · +2 Melee Skills · 12%+ Attack Speed · 60% effect of Socketed Items",
+ "필수 옵션 세 가지만 맞으면 됩니다. 더 싸게 맞추려면 전투 에센스 제작 방법을 확인해주세요. 냉기 피해 + 동결 축적을 직접 붙이려면 노 타락, 노 축성, 노 훼손인 것을 사서 아래 제작 방법을 보세요.": "The three required modifiers are all you need. For a cheaper option, see the Battle Essence crafting guide. To add Cold Damage + Freeze Buildup yourself, buy one that is not Corrupted, Sanctified or Desecrated and follow the crafting guide below.",
+ "전투 에센스 제작 방법": "Battle Essence crafting guide",
+ "전투 에센스 제작 방법: 가성비 육척봉 (저자본)": "Battle Essence crafting guide: budget Quarterstaff (Low Budget)"
 }
