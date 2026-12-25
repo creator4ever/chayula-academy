@@ -1266,5 +1266,20 @@
  "20레벨(저자본 18레벨), 분화구": "Level 20 (Low Budget: level 18), Crater",
  "20레벨(저자본 18레벨)": "Level 20 (Low Budget: level 18)",
  "서리의 파도 +3 분광기는 사재기로 값이 올랐습니다. 꼭 당장 사지 마시고 천천히 사세요.": "Prism of Belief with +3 Wave of Frost has gone up in price because people are hoarding it. Do not buy it right away. Take your time.",
- "고자본 믿음의 분광기, 저자본 희귀 주얼. 서리의 파도 +3 분광기는 사재기로 값이 올랐습니다. 꼭 당장 사지 마시고 천천히 사세요.": "Prism of Belief on High Budget, Rare Jewel on Low Budget. Prism of Belief with +3 Wave of Frost has gone up in price because people are hoarding it. Do not buy it right away. Take your time."
+ "고자본 믿음의 분광기, 저자본 희귀 주얼. 서리의 파도 +3 분광기는 사재기로 값이 올랐습니다. 꼭 당장 사지 마시고 천천히 사세요.": "Prism of Belief on High Budget, Rare Jewel on Low Budget. Prism of Belief with +3 Wave of Frost has gone up in price because people are hoarding it. Do not buy it right away. Take your time.",
+ "초당 피해 600 이상": "600 DPS or higher",
+ "원소 피해 80% 이상": "80%+ Elemental Damage",
+ "근접 스킬 +4 · 초당 1.65 이상 · 초당 피해 600 이상": "+4 Melee Skills · 1.65+ APS · 600+ DPS",
+ "주력인 천둥 같은 충격은 무기 피해를 쓰지 않아서 스킬 레벨과 공격 속도가 먼저입니다. 서리의 파도에 넣은 분화구는 무기 피해를 쓰니 초당 피해도 600 이상으로 맞춥니다.": "Your main damage, Thunderous Impact, does not use weapon damage, so skill level and Attack Speed come first. Crater on Wave of Frost does use weapon damage, so also get 600 DPS or higher.",
+ "필수 옵션 세 가지만 맞으면 됩니다. 냉기 피해 + 동결 축적을 직접 붙이려면 노 타락, 노 축성, 노 훼손인 것을 사서 아래 제작 방법을 보세요.": "The three required modifiers are all you need. To add Cold Damage + Freeze Buildup yourself, buy one that is not Corrupted, Sanctified or Desecrated and follow the crafting guide below.",
+ "근접 스킬 +4와 초당 공격 횟수 1.65 이상은 그대로입니다. 분화구가 무기 피해를 써서 초당 피해를 봅니다.": "+4 Melee Skills and 1.65+ attacks per second stay the same. Crater uses weapon damage, so check the DPS.",
+ "저자본은 초당 피해 600 이상이면 됩니다. 주력인 천둥 같은 충격은 무기 피해를 쓰지 않지만, v2의 분화구는 무기 피해를 씁니다. 근접 스킬 레벨 +4, 초당 공격 횟수 1.65 이상과 함께 보세요. 고자본은 공격 스킬의 원소 피해를 남기고 물리 피해가 붙어 DPS가 높은 무기도 좋습니다.": "On Low Budget, 600 DPS or higher is enough. Your main damage, Thunderous Impact, does not use weapon damage, but Crater in v2 does. Look for it together with +4 Melee Skills and 1.65+ attacks per second. On High Budget, a weapon that keeps Elemental Damage with Attack Skills and also has Physical Damage for high DPS is good too.",
+ "믿음의 분광기 (서리의 파도 +2)": "Prism of Belief (+2 Wave of Frost)",
+ "희귀 주얼, 믿음의 분광기 (서리의 파도 +2)": "Rare Jewel, Prism of Belief (+2 Wave of Frost)",
+ "서리의 파도 +2 분광기도 추천합니다. 희귀 주얼과 같은 자리라 둘 중 하나만 넣습니다.": "Prism of Belief with +2 Wave of Frost is also recommended. It goes in the same socket as the Rare Jewel, so use only one of them.",
+ "추천: 믿음의 분광기, 서리의 파도 스킬 레벨 +2 (희귀 주얼 대신)": "Recommended: Prism of Belief with +2 to Level of Wave of Frost (instead of the Rare Jewel)",
+ "과대망상은 자유의 대가만 있으면 됩니다. 다른 할당은 없어도 됩니다. 서리의 파도 +2 분광기도 추천합니다. 희귀 주얼과 같은 자리라 둘 중 하나만 넣습니다.": "Megalomaniac only needs Price of Freedom. The other allocated passives do not matter. Prism of Belief with +2 Wave of Frost is also recommended. It goes in the same socket as the Rare Jewel, so use only one of them.",
+ "원소 피해, 공격 속도, 상태 이상 강도를 챙깁니다. 서리의 파도 +2 분광기도 추천합니다. 희귀 주얼과 같은 자리라 둘 중 하나만 넣습니다.": "Get Elemental Damage, Attack Speed and Magnitude of Ailments. Prism of Belief with +2 Wave of Frost is also recommended. It goes in the same socket as the Rare Jewel, so use only one of them.",
+ "고자본 믿음의 분광기, 저자본 희귀 주얼 또는 서리의 파도 +2 분광기.": "Prism of Belief on High Budget, Rare Jewel or +2 Wave of Frost Prism of Belief on Low Budget.",
+ "고자본 믿음의 분광기, 저자본 희귀 주얼 또는 서리의 파도 +2 분광기. 서리의 파도 +3 분광기는 사재기로 값이 올랐습니다. 꼭 당장 사지 마시고 천천히 사세요.": "Prism of Belief on High Budget, Rare Jewel or +2 Wave of Frost Prism of Belief on Low Budget. Prism of Belief with +3 Wave of Frost has gone up in price because people are hoarding it. Do not buy it right away. Take your time."
 }

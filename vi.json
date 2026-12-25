@@ -1266,5 +1266,20 @@
  "20레벨(저자본 18레벨), 분화구": "Cấp 20 (ngân sách thấp: cấp 18), Crater",
  "20레벨(저자본 18레벨)": "Cấp 20 (ngân sách thấp: cấp 18)",
  "서리의 파도 +3 분광기는 사재기로 값이 올랐습니다. 꼭 당장 사지 마시고 천천히 사세요.": "Prism of Belief +3 Wave of Frost đang tăng giá vì bị gom hàng. Đừng mua ngay, cứ từ từ mua.",
- "고자본 믿음의 분광기, 저자본 희귀 주얼. 서리의 파도 +3 분광기는 사재기로 값이 올랐습니다. 꼭 당장 사지 마시고 천천히 사세요.": "Ngân sách cao: Prism of Belief, ngân sách thấp: Jewel Rare. Prism of Belief +3 Wave of Frost đang tăng giá vì bị gom hàng. Đừng mua ngay, cứ từ từ mua."
+ "고자본 믿음의 분광기, 저자본 희귀 주얼. 서리의 파도 +3 분광기는 사재기로 값이 올랐습니다. 꼭 당장 사지 마시고 천천히 사세요.": "Ngân sách cao: Prism of Belief, ngân sách thấp: Jewel Rare. Prism of Belief +3 Wave of Frost đang tăng giá vì bị gom hàng. Đừng mua ngay, cứ từ từ mua.",
+ "초당 피해 600 이상": "DPS từ 600",
+ "원소 피해 80% 이상": "Elemental Damage từ 80%",
+ "근접 스킬 +4 · 초당 1.65 이상 · 초당 피해 600 이상": "+4 Melee Skills · từ 1.65 đòn/giây · DPS từ 600",
+ "주력인 천둥 같은 충격은 무기 피해를 쓰지 않아서 스킬 레벨과 공격 속도가 먼저입니다. 서리의 파도에 넣은 분화구는 무기 피해를 쓰니 초당 피해도 600 이상으로 맞춥니다.": "Sát thương chính là Thunderous Impact không dùng sát thương vũ khí, nên cấp skill và Attack Speed là ưu tiên. Crater gắn vào Wave of Frost thì có dùng, nên cần DPS từ 600.",
+ "필수 옵션 세 가지만 맞으면 됩니다. 냉기 피해 + 동결 축적을 직접 붙이려면 노 타락, 노 축성, 노 훼손인 것을 사서 아래 제작 방법을 보세요.": "Chỉ cần đủ ba mod bắt buộc. Nếu muốn tự thêm Cold Damage + Freeze Buildup, hãy mua cây chưa Corrupted, Sanctified hay Desecrated rồi xem cách craft bên dưới.",
+ "근접 스킬 +4와 초당 공격 횟수 1.65 이상은 그대로입니다. 분화구가 무기 피해를 써서 초당 피해를 봅니다.": "+4 Melee Skills và từ 1.65 đòn/giây giữ nguyên. Crater dùng sát thương vũ khí nên cần xem DPS.",
+ "저자본은 초당 피해 600 이상이면 됩니다. 주력인 천둥 같은 충격은 무기 피해를 쓰지 않지만, v2의 분화구는 무기 피해를 씁니다. 근접 스킬 레벨 +4, 초당 공격 횟수 1.65 이상과 함께 보세요. 고자본은 공격 스킬의 원소 피해를 남기고 물리 피해가 붙어 DPS가 높은 무기도 좋습니다.": "Ngân sách thấp thì DPS từ 600 là đủ. Sát thương chính là Thunderous Impact không dùng sát thương vũ khí, nhưng Crater ở v2 thì có. Hãy xem cùng với +4 Melee Skills và từ 1.65 đòn/giây. Ngân sách cao thì vũ khí giữ được Elemental Damage with Attack Skills và có thêm Physical Damage để DPS cao cũng tốt.",
+ "믿음의 분광기 (서리의 파도 +2)": "Prism of Belief (+2 Wave of Frost)",
+ "희귀 주얼, 믿음의 분광기 (서리의 파도 +2)": "Jewel Rare, Prism of Belief (+2 Wave of Frost)",
+ "서리의 파도 +2 분광기도 추천합니다. 희귀 주얼과 같은 자리라 둘 중 하나만 넣습니다.": "Prism of Belief +2 Wave of Frost cũng đáng dùng. Nó dùng chung ô với Jewel Rare nên chỉ gắn một trong hai.",
+ "추천: 믿음의 분광기, 서리의 파도 스킬 레벨 +2 (희귀 주얼 대신)": "Nên dùng: Prism of Belief +2 to Level of Wave of Frost (thay cho Jewel Rare)",
+ "과대망상은 자유의 대가만 있으면 됩니다. 다른 할당은 없어도 됩니다. 서리의 파도 +2 분광기도 추천합니다. 희귀 주얼과 같은 자리라 둘 중 하나만 넣습니다.": "Megalomaniac chỉ cần có Price of Freedom. Các passive khác không quan trọng. Prism of Belief +2 Wave of Frost cũng đáng dùng. Nó dùng chung ô với Jewel Rare nên chỉ gắn một trong hai.",
+ "원소 피해, 공격 속도, 상태 이상 강도를 챙깁니다. 서리의 파도 +2 분광기도 추천합니다. 희귀 주얼과 같은 자리라 둘 중 하나만 넣습니다.": "Lấy Elemental Damage, Attack Speed và Magnitude of Ailments. Prism of Belief +2 Wave of Frost cũng đáng dùng. Nó dùng chung ô với Jewel Rare nên chỉ gắn một trong hai.",
+ "고자본 믿음의 분광기, 저자본 희귀 주얼 또는 서리의 파도 +2 분광기.": "Ngân sách cao: Prism of Belief. Ngân sách thấp: Jewel Rare hoặc Prism of Belief +2 Wave of Frost.",
+ "고자본 믿음의 분광기, 저자본 희귀 주얼 또는 서리의 파도 +2 분광기. 서리의 파도 +3 분광기는 사재기로 값이 올랐습니다. 꼭 당장 사지 마시고 천천히 사세요.": "Ngân sách cao: Prism of Belief. Ngân sách thấp: Jewel Rare hoặc Prism of Belief +2 Wave of Frost. Prism of Belief +3 Wave of Frost đang tăng giá vì bị gom hàng. Đừng mua ngay, cứ từ từ mua."
 }
