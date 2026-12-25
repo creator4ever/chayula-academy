@@ -877,5 +877,7 @@
 "소모 효율이 15% 증가합니다. 메드베드의 살상을 쓴다면 필수입니다.": "Gives 15% increased Cost Efficiency. A must if you use Medved's Felling.",
 "심연의 소진의 영향을 받은 대상에 대한 이동 불가 축적": "Immobilisation buildup against targets affected by Abyssal Wasting",
 "정신력당 공격 속도, 감전의 강도": "Attack Speed per Spirit, Magnitude of Shock",
-"에너지 보호막 최대치 (수치 또는 %)": "Maximum Energy Shield (flat or %)"
+"에너지 보호막 최대치 (수치 또는 %)": "Maximum Energy Shield (flat or %)",
+"소켓 제한 없음 (타락 주의)": "Any number of sockets (beware corrupted)",
+"소켓 제한 없이 찾으면 매물이 더 많습니다. 대신 타락한 투구는 소켓을 더 뚫을 수 없으니, 소켓이 2개보다 적으면 타락하지 않은 것만 사세요. 모자란 소켓은 숙련공의 오브로 뚫습니다.": "Searching without a socket limit shows more listings. But a corrupted helmet can't get any more sockets, so if it has fewer than 2, only buy an uncorrupted one. Add the missing sockets with an Artificer's Orb."
 }
