@@ -1359,7 +1359,6 @@
  "서리의 파도 + 분화구": "Wave of Frost + Crater",
  "균열이 모임": "Khe nứt gom lại",
  "여진 발생": "Aftershock",
- "스타터 때는 분화구 피해가 부족해 뺐지만, 스펙이 오르고 왕의 광분도 함께 써서 다시 넣었습니다.": "Lúc mới chơi Crater thiếu sát thương nên bỏ ra. Giờ đồ đã tốt hơn và dùng cùng Fury of the King nên đưa vào lại.",
  "대신 마나를 훨씬 많이 씁니다": "Đổi lại tốn Mana hơn nhiều",
  "스킬 레벨 상승": "Cấp skill cao hơn",
  "빠른 공격 속도": "Attack Speed cao",
@@ -1392,5 +1391,6 @@
  "97레벨: 선회 공격 1포인트를 빼고 찍습니다.": "Level 97: bỏ 1 điểm Whirling Assault để lấy.",
  "97레벨 미만: 육척봉 속도와 선회 공격 대신 찍습니다.": "Dưới level 97: lấy thay cho Quarterstaff Speed và Whirling Assault.",
  "98레벨 이상: 아무것도 빼지 않고 찍습니다.": "Level 98 trở lên: lấy luôn, không cần bỏ gì.",
- "마나 재생 속도 증가가 플라스크 회복량에도 적용됩니다. 97레벨은 선회 공격 1포인트를 빼고 찍고, 98레벨부터는 그냥 찍습니다. 97레벨이 안 되면 육척봉 속도와 선회 공격 대신 찍습니다.": "Mana Regeneration Rate tăng thêm cũng áp dụng cho lượng hồi của flask. Ở level 97, bỏ 1 điểm Whirling Assault để lấy. Từ level 98 thì lấy luôn. Dưới level 97 thì lấy thay cho Quarterstaff Speed và Whirling Assault."
+ "마나 재생 속도 증가가 플라스크 회복량에도 적용됩니다. 97레벨은 선회 공격 1포인트를 빼고 찍고, 98레벨부터는 그냥 찍습니다. 97레벨이 안 되면 육척봉 속도와 선회 공격 대신 찍습니다.": "Mana Regeneration Rate tăng thêm cũng áp dụng cho lượng hồi của flask. Ở level 97, bỏ 1 điểm Whirling Assault để lấy. Từ level 98 thì lấy luôn. Dưới level 97 thì lấy thay cho Quarterstaff Speed và Whirling Assault.",
+ "스타터 때는 분화구 피해가 부족해 뺐지만, 스펙이 오르고 왕의 광분 스킬의 균열이 서로 이어지는 시너지가 있어서 다시 넣었습니다.": "Lúc mới chơi Crater thiếu sát thương nên bỏ ra. Giờ đồ đã tốt hơn và khe nứt của nó nối với khe nứt từ skill của Fury of the King nên đưa vào lại."
 }
