@@ -1,79 +1,99 @@
-// 크리스마스 꾸밈. 이 파일 하나에 다 들어 있다. END 가 지나면 저절로 꺼지고, 바로 끄려면 END 를 지난 날짜로 바꾼다.
+// 새해맞이 꾸밈. 이 파일 하나에 다 들어 있다. END 가 지나면 저절로 꺼지고, 바로 끄려면 END 를 지난 날짜로 바꾼다.
 // 다시 켜거나 다른 행사로 바꿀 때도 이 파일만 고친다. 다크와 라이트 단추는 그대로 쓸 수 있다.
 (() => {
-  const END = '2027-01-01T00:00:00+09:00';
+  const END = '2027-01-08T00:00:00+09:00', NEW = '2027-01-01T00:00:00+09:00';
   if (Date.now() >= Date.parse(END)) return;
   const root = document.documentElement;
-  root.dataset.festa = 'xmas';
+  root.dataset.festa = 'newyear';
   const url = (w, h, body) => `url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">${body}</svg>`)}")`;
 
-  // 머리말 아래 전구 줄. 두 벌을 겹쳐 천천히 번갈아 밝아진다.
-  const COL = ['#e5484d', '#f2c14e', '#3fae6a', '#f4efe2'];
-  const bulbs = on => COL.map((c, i) => {
-    const x = 16 + i * 32, y = i % 2 ? 7 : 5;
-    return (i % 2 == on ? `<circle cx="${x}" cy="${y + 5}" r="7" fill="${c}" opacity=".28"/>` : '') + `<rect x="${x - 1.5}" y="${y - 1}" width="3" height="3" fill="#3b4a41"/><ellipse cx="${x}" cy="${y + 5}" rx="2.8" ry="4" fill="${c}"/>`;
-  }).join('');
-  const WIRE = '<path d="M0 1Q16 9 32 5T64 5T96 5T128 1" fill="none" stroke="#3b4a41" stroke-width="1.3"/>';
-  const lights = on => url(128, 20, WIRE + bulbs(on));
+  // 인사말. 해가 바뀌기 전과 후에 모두 맞는 말이고, 일본어만 전과 후의 인사가 달라 날짜로 바꾼다.
+  const HI = {
+    ko: '2027 새해 복 많이 받으세요', en: 'Happy New Year 2027', zh: '2027 新年快樂', th: 'สวัสดีปีใหม่ 2027', vi: 'Chúc mừng năm mới 2027',
+    ja: Date.now() < Date.parse(NEW) ? 'よいお年をお迎えください' : '明けましておめでとうございます',
+  }[root.lang.slice(0, 2)] || 'Happy New Year 2027';
 
-  const HAT = url(40, 32, '<path d="M6 24C8 11 17 3 28 5c5 1 8 5 7 10-3-3-6-3-8-1 2 3 3 6 3 10z" fill="#d1343b"/><path d="M27 14c-1 3 1 6 3 10h-6c1-4 1-7 3-10z" fill="#a8242b"/><rect x="3" y="22" width="30" height="7" rx="3.5" fill="#f6f3ea"/><circle cx="35" cy="17" r="4" fill="#f6f3ea"/>');
+  // 머리말 아래 청사초롱 줄. 두 벌을 겹쳐 천천히 번갈아 밝아진다.
+  const lamp = (x, y) => `<path d="M${x} ${y - 3}v3" stroke="#6b5a3a"/><path d="M${x - 3} ${y}h6l1.4 5h-8.8z" fill="#d8433a"/><path d="M${x - 4.4} ${y + 5}h8.8L${x + 3} ${y + 10}h-6z" fill="#3b6fc4"/><path d="M${x - 3} ${y}h6M${x - 3} ${y + 10}h6" stroke="#e9c46a"/><path d="M${x} ${y + 10}v3" stroke="#e9c46a"/>`;
+  const lamps = on => [[24, 5], [72, 5], [120, 5], [168, 5]].map(([x, y], i) => (i % 2 == on ? `<circle cx="${x}" cy="${y + 5}" r="10" fill="#ffcf6b" opacity=".3"/>` : '') + lamp(x, y)).join('');
+  const WIRE = '<path d="M0 1Q24 5 48 1T96 1T144 1T192 1" fill="none" stroke="#6b5a3a" stroke-width="1.2"/>';
+  const lights = on => url(192, 22, WIRE + lamps(on));
 
-  // 바닥의 눈밭과 나무
-  const tree = (x, y, s, c, snow) => `<g transform="translate(${x} ${y}) scale(${s})"><rect x="-2" y="0" width="4" height="7" fill="#5b4330"/><path d="M0-40L11-22H6L15-9H8L18 2H-18L-8-9H-15L-6-22H-11z" fill="${c}"/><path d="M0-40L6-30Q2-32 0-29Q-3-32-6-30z" fill="${snow}"/></g>`;
-  const scene = (back, front, t1, t2, snow) => url(720, 84, `<path d="M0 60Q120 34 260 54T520 50T720 60V84H0z" fill="${back}"/>${tree(70, 52, .7, t2, snow)}${tree(212, 50, .55, t2, snow)}${tree(430, 52, .75, t2, snow)}${tree(640, 52, .6, t2, snow)}${tree(120, 66, 1, t1, snow)}${tree(330, 68, .85, t1, snow)}${tree(560, 66, 1.05, t1, snow)}<path d="M0 72Q90 58 200 70T420 70T600 68T720 72V84H0z" fill="${front}"/>`);
+  // 제목 옆의 작은 폭죽
+  const ray = (n, r, q, c) => Array.from({ length: n }, (_, i) => { const a = i / n * 2 * Math.PI, x = Math.cos(a), y = Math.sin(a); return `<path d="M${16 + x * r} ${16 + y * r}L${16 + x * q} ${16 + y * q}" stroke="${c[i % c.length]}" stroke-width="2.6" stroke-linecap="round"/>`; }).join('');
+  const BURST = url(32, 32, ray(10, 6, 13, ['#f2c14e', '#e8604c']) + '<circle cx="16" cy="16" r="2.4" fill="#fff2c9"/>');
+
+  // 바닥의 해돋이. 해는 가운데 하나, 산은 옆으로 이어진다.
+  const sun = (c, glow) => url(420, 150, `<defs><radialGradient id="g"><stop offset="0" stop-color="${glow}" stop-opacity=".6"/><stop offset="1" stop-color="${glow}" stop-opacity="0"/></radialGradient></defs><ellipse cx="210" cy="110" rx="210" ry="76" fill="url(#g)"/><circle cx="210" cy="106" r="30" fill="${c}"/>`);
+  const hills = (a, b, c) => url(720, 72, `<path d="M0 34L60 16 118 36 190 10 262 38 330 26 392 40 470 14 540 36 610 18 668 36 720 34V72H0z" fill="${a}"/><path d="M0 50L84 32 160 52 246 34 330 54 420 38 520 54 604 34 720 50V72H0z" fill="${b}"/><path d="M0 62Q90 50 180 60T360 60T540 60T720 62V72H0z" fill="${c}"/>`);
+  const scene = (s, h) => `${h} 50% 100%/720px 72px repeat-x,${s} 50% 100%/420px 150px no-repeat`;
 
   const css = document.createElement('style');
   css.textContent = `
-:root[data-festa]{--bg:#0b1410;--p:#131d18;--p2:#1b2821;--l:#2c3d34;--deep:#101915;--top:#08100c;--tag:#0b130f;--fld:#0c1511;--b2:#4c5f55}
-:root[data-festa][data-skin=light]{--bg:#e6efe9;--p:#fff;--p2:#eff5f1;--l:#cbd8d0;--deep:#f5f9f6;--top:#fff;--tag:#f1f6f3;--fld:#fff;--b2:#93a59b}
-[data-festa] :is(.bt.m,.on .st,.tog [aria-pressed=true]){background:#b3282e;border-color:#b3282e;color:#fff}
-[data-festa] .bt.m:hover{background:#c5343a;border-color:#c5343a}
+:root[data-festa]{--bg:#0c1020;--p:#141a2c;--p2:#1d2439;--l:#2f3853;--deep:#10162a;--top:#090c19;--tag:#0c1122;--fld:#0d1224;--b2:#525d7e}
+:root[data-festa][data-skin=light]{--bg:#f7efe4;--p:#fff;--p2:#fbf5ec;--l:#e3d6c3;--deep:#fdf9f3;--top:#fff;--tag:#faf4ea;--fld:#fff;--b2:#b09d84}
+[data-festa] :is(.bt.m,.on .st,.tog [aria-pressed=true]){background:#b8372b;border-color:#b8372b;color:#fff}
+[data-festa] .bt.m:hover{background:#c94536;border-color:#c94536}
 [data-festa] :where(.top){position:relative}
-[data-festa] .top::before,[data-festa] .top::after{content:"";position:absolute;left:0;right:0;top:100%;height:20px;background:${lights(0)} 0 0/128px 20px repeat-x;pointer-events:none}
+[data-festa] .top::before,[data-festa] .top::after{content:"";position:absolute;left:0;right:0;top:100%;height:22px;background:${lights(0)} 0 0/192px 22px repeat-x;pointer-events:none}
 [data-festa] .top::after{background-image:${lights(1)};animation:festa 5s ease-in-out infinite}
 [data-festa] .top h1:not([id])::before{top:-2px}
-[data-festa] .vs{padding-top:22px}
+[data-festa] .vs{padding-top:24px}
 @keyframes festa{50%{opacity:0}}
 [data-festa] .top h1{position:relative}
-[data-festa] .top h1::before{content:"";position:absolute;left:-11px;top:-9px;width:20px;height:16px;background:${HAT} 0 0/contain no-repeat;transform:rotate(-22deg);pointer-events:none}
-[data-festa] footer::before{content:"";display:block;height:84px;margin-bottom:16px;background:${scene('#22332b', '#33473d', '#1f5a3c', '#17412c', '#dfe9e4')} 50% 100%/720px 84px repeat-x}
-[data-festa][data-skin=light] footer::before{background-image:${scene('#d3e1d9', '#ffffff', '#2f7a52', '#6ea487', '#ffffff')}}
+[data-festa] .top h1::before{content:"";position:absolute;left:-13px;top:-9px;width:18px;height:18px;background:${BURST} 0 0/contain no-repeat;pointer-events:none}
+[data-festa] footer::before{content:"${HI}";display:block;height:150px;margin-bottom:16px;padding-top:12px;box-sizing:border-box;text-align:center;font-size:19px;font-weight:700;color:#f2cf7a;background:${scene(sun('#f0603c', '#ff9a4d'), hills('#2a3352', '#1f2742', '#171d33'))}}
+[data-festa][data-skin=light] footer::before{color:#9a3a22;background:${scene(sun('#ee5a38', '#ffb26b'), hills('#d9c3a8', '#c4a98a', '#ad9072'))}}
 [data-festa] footer{border-top:0;padding-top:0}
-#snow{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+#festa{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
 @media(prefers-reduced-motion:reduce){[data-festa] .top::after{animation:none}}`;
   document.head.append(css);
 
-  // 눈은 글 상자 뒤에서만 내려 글을 가리지 않는다. 움직임 줄이기를 켠 기기에서는 내리지 않는다.
+  // 불꽃놀이는 글 상자 뒤에서만 터져 글을 가리지 않는다. 움직임 줄이기를 켠 기기에서는 터지지 않는다.
   if (matchMedia('(prefers-reduced-motion:reduce)').matches) return;
   addEventListener('DOMContentLoaded', () => {
     const cv = document.createElement('canvas'), c = cv.getContext('2d');
-    cv.id = 'snow';
+    cv.id = 'festa';
     cv.setAttribute('aria-hidden', 'true');
     document.body.prepend(cv);
-    let W, H, flakes = [], last = 0;
+    const DARK = ['#f2c14e', '#ff7a59', '#7fb2ff', '#fff0c2'], LIGHT = ['#d9992b', '#d8553a', '#5f8fd0', '#c98a4a'];
+    let W, H, last = 0, next = 0, fire = [];
     const size = () => {
       const d = Math.min(devicePixelRatio || 1, 2);
       W = innerWidth; H = innerHeight;
       cv.width = W * d; cv.height = H * d;
       c.setTransform(d, 0, 0, d, 0, 0);
-      const n = Math.min(70, Math.round(W * H / 14000));
-      flakes = Array.from({ length: n }, (_, i) => flakes[i] || { x: Math.random(), y: Math.random(), r: 1 + Math.random() * 1.8, v: 14 + Math.random() * 20, p: Math.random() * 7 });
+    };
+    // 넓은 화면에서는 글 상자가 없는 양옆에서 더 자주 터진다.
+    const burst = () => {
+      const side = (W - 1280) / 2, x = side > 60 && Math.random() < .75 ? (Math.random() < .5 ? Math.random() * side : W - Math.random() * side) : Math.random() * W;
+      const n = 26, v = 55 + Math.random() * 45, k = Math.floor(Math.random() * 4);
+      fire.push({ x, y: H * (.12 + Math.random() * .6), t: 0, k, p: Array.from({ length: n }, (_, i) => { const a = i / n * 2 * Math.PI, s = v * (i % 2 ? 1 : .62); return [Math.cos(a) * s, Math.sin(a) * s]; }) });
     };
     const draw = now => {
       requestAnimationFrame(draw);
       if (now - last < 32) return;
       const dt = Math.min(.1, (now - last) / 1000);
       last = now;
+      if (now > next) { burst(); next = now + 1500 + Math.random() * 1500; }
       c.clearRect(0, 0, W, H);
-      c.fillStyle = root.dataset.skin == 'light' ? '#a9c0b4' : '#dfeae5';
-      for (const f of flakes) {
-        f.y += f.v * dt / H;
-        if (f.y > 1.02) { f.y = -.02; f.x = Math.random(); }
-        c.globalAlpha = .25 + f.r / 6;
-        c.beginPath();
-        c.arc(f.x * W + Math.sin(now / 2400 + f.p) * 12, f.y * H, f.r, 0, 7);
-        c.fill();
+      c.lineWidth = 1.8;
+      c.lineCap = 'round';
+      const light = root.dataset.skin == 'light', col = light ? LIGHT : DARK;
+      fire = fire.filter(f => (f.t += dt) < 2.2);
+      for (const f of fire) {
+        // 처음에 빠르게 퍼지고 점점 느려지며 아래로 처진다.
+        const at = t => [1 - Math.exp(-2.6 * t), 14 * t * t], [a, g] = at(f.t), [b, h] = at(Math.max(0, f.t - .13));
+        c.globalAlpha = Math.max(0, 1 - f.t / 2.2) * (light ? .6 : .7) * (W < 700 ? .5 : 1);  // 휴대폰은 여백이 없어 흐리게
+        f.p.forEach(([x, y], i) => {
+          c.strokeStyle = col[(f.k + i % 2) % 4];
+          c.beginPath();
+          c.moveTo(f.x + x * b, f.y + y * b + h);
+          c.lineTo(f.x + x * a, f.y + y * a + g);
+          c.stroke();
+        });
       }
+      c.globalAlpha = 1;
     };
     size();
     addEventListener('resize', size);
