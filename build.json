@@ -7170,14 +7170,71 @@
       "icon": "r-prism",
       "qty": "저자본",
       "d": "모든 원소 저항이 기본으로 붙습니다",
-      "p": "Prismatic_Ring"
+      "p": "Prismatic_Ring",
+      "trade": [
+       {
+        "type": "분광 반지",
+        "r": "rare",
+        "il": 65,
+        "no": [
+         "corrupted",
+         "sanctified",
+         "desecrated"
+        ],
+        "s": [
+         [
+          "pseudo.pseudo_number_of_empty_prefix_mods",
+          1
+         ]
+        ],
+        "n": [
+         [
+          "2557965901"
+         ],
+         [
+          "707457662"
+         ]
+        ]
+       }
+      ],
+      "look": "버려도 되는 접미가 있는지는 직접 확인하세요."
      },
      {
       "name": "황금 반지",
       "icon": "r-gold",
       "qty": "고자본",
       "d": "아이템 희귀도(매찬)가 기본으로 붙습니다",
-      "p": "Gold_Ring"
+      "p": "Gold_Ring",
+      "trade": [
+       {
+        "type": "황금 반지",
+        "r": "rare",
+        "il": 65,
+        "no": [
+         "corrupted",
+         "sanctified",
+         "desecrated"
+        ],
+        "s": [
+         [
+          "pseudo.pseudo_number_of_empty_prefix_mods",
+          1
+         ]
+        ],
+        "n": [
+         [
+          "3917489142"
+         ],
+         [
+          "2557965901"
+         ],
+         [
+          "707457662"
+         ]
+        ]
+       }
+      ],
+      "look": "버려도 되는 접미가 있는지는 직접 확인하세요."
      }
     ],
     "mats": [
@@ -7285,7 +7342,33 @@
       "icon": "staff",
       "qty": "",
       "d": "초당 공격 횟수 1.65 이상, 초당 피해 400 이상, 공격 스킬의 원소 피해 100% 이상, 노 타락, 노 축성",
-      "p": "Quarterstaves"
+      "p": "Quarterstaves",
+      "trade": [
+       {
+        "t": "가성비 재료",
+        "cat": "weapon.warstaff",
+        "r": "rare",
+        "f": {
+         "aps": 1.65,
+         "dps": 400
+        },
+        "no": [
+         "corrupted",
+         "sanctified"
+        ],
+        "s": [
+         [
+          "387439868",
+          100
+         ]
+        ],
+        "x": [
+         [
+          "rune.stat_1963398329"
+         ]
+        ]
+       }
+      ]
      }
     ],
     "mats": [
@@ -7302,32 +7385,6 @@
       "qty": "선택",
       "d": "에센스가 접미만 지우게 합니다",
       "p": "Omen_of_Dextral_Crystallisation"
-     }
-    ],
-    "trade": [
-     {
-      "t": "가성비 재료",
-      "cat": "weapon.warstaff",
-      "r": "rare",
-      "f": {
-       "aps": 1.65,
-       "dps": 400
-      },
-      "no": [
-       "corrupted",
-       "sanctified"
-      ],
-      "s": [
-       [
-        "387439868",
-        100
-       ]
-      ],
-      "x": [
-       [
-        "rune.stat_1963398329"
-       ]
-      ]
      }
     ],
     "shots": [
@@ -7362,7 +7419,36 @@
       "icon": "staff",
       "qty": "",
       "d": "근접 스킬 레벨과 공격 속도를 먼저 봅니다",
-      "p": "Quarterstaves"
+      "p": "Quarterstaves",
+      "trade": [
+       {
+        "cat": "weapon.warstaff",
+        "r": "rare",
+        "f": {
+         "aps": 1.65
+        },
+        "no": [
+         "corrupted",
+         "sanctified",
+         "desecrated"
+        ],
+        "s": [
+         [
+          "9187492",
+          4
+         ],
+         [
+          "pseudo.pseudo_number_of_empty_prefix_mods",
+          1
+         ]
+        ],
+        "n": [
+         [
+          "387439868"
+         ]
+        ]
+       }
+      ]
      }
     ],
     "mats": [
@@ -7437,7 +7523,26 @@
       "icon": "staff-dream",
       "qty": "",
       "d": "모든 근접 스킬 레벨 +5, 초당 공격 횟수 1.4",
-      "p": "Dreaming_Quarterstaff"
+      "p": "Dreaming_Quarterstaff",
+      "trade": [
+       {
+        "cat": "weapon.warstaff",
+        "r": "magic",
+        "f": {
+         "aps": 1.4
+        },
+        "no": [
+         "corrupted",
+         "sanctified"
+        ],
+        "s": [
+         [
+          "9187492",
+          5
+         ]
+        ]
+       }
+      ]
      }
     ],
     "mats": [
@@ -7541,7 +7646,30 @@
       "icon": "staff-dream",
       "qty": "",
       "d": "모든 근접 스킬 레벨 +5, 공격 스킬의 원소 피해 120% 이상, 초당 공격 횟수 1.4 이상",
-      "p": "Dreaming_Quarterstaff"
+      "p": "Dreaming_Quarterstaff",
+      "trade": [
+       {
+        "cat": "weapon.warstaff",
+        "r": "magic",
+        "f": {
+         "aps": 1.4
+        },
+        "no": [
+         "corrupted",
+         "sanctified"
+        ],
+        "s": [
+         [
+          "9187492",
+          5
+         ],
+         [
+          "387439868",
+          120
+         ]
+        ]
+       }
+      ]
      }
     ],
     "mats": [
@@ -7650,7 +7778,34 @@
       "icon": "staff-dream",
       "qty": "",
       "d": "번개 피해가 훼손으로 붙은 것. 노 타락, 노 축성",
-      "p": "Quarterstaves"
+      "p": "Quarterstaves",
+      "trade": [
+       {
+        "cat": "weapon.warstaff",
+        "r": "rare",
+        "f": {
+         "aps": 1.65
+        },
+        "no": [
+         "corrupted",
+         "sanctified"
+        ],
+        "s": [
+         [
+          "9187492",
+          5
+         ],
+         [
+          "desecrated.stat_2231156303"
+         ]
+        ],
+        "n": [
+         [
+          "387439868"
+         ]
+        ]
+       }
+      ]
      }
     ],
     "mats": [
@@ -7718,7 +7873,24 @@
       "icon": "gloves",
       "qty": "",
       "d": "접미에 버려도 되는 옵션이 있는 것",
-      "p": "Gloves"
+      "p": "Gloves",
+      "trade": [
+       {
+        "cat": "armour.gloves",
+        "r": "rare",
+        "no": [
+         "corrupted",
+         "sanctified"
+        ],
+        "s": [
+         [
+          "9187492",
+          2
+         ]
+        ]
+       }
+      ],
+      "look": "버려도 되는 접미가 있는지는 직접 확인하세요."
      }
     ],
     "mats": [
@@ -7763,7 +7935,36 @@
       "icon": "gloves",
       "qty": "",
       "d": "접미에 모든 근접 스킬 레벨 +2, 공격 속도, 버려도 되는 옵션이 하나씩 있는 것. 노 타락",
-      "p": "Gloves"
+      "p": "Gloves",
+      "trade": [
+       {
+        "cat": "armour.gloves",
+        "r": "rare",
+        "f": {
+         "rune_sockets": 2
+        },
+        "no": [
+         "corrupted",
+         "sanctified"
+        ],
+        "s": [
+         [
+          "9187492",
+          2
+         ],
+         [
+          "681332047",
+          12
+         ]
+        ],
+        "x": [
+         [
+          "crafted.stat_2081918629"
+         ]
+        ]
+       }
+      ],
+      "look": "버려도 되는 접미가 있는지는 직접 확인하세요."
      }
     ],
     "mats": [
@@ -7824,14 +8025,42 @@
       "icon": "boots",
       "qty": "",
       "d": "천둥 같은 충격. 노 타락",
-      "p": "Thunderstep"
+      "p": "Thunderstep",
+      "trade": [
+       {
+        "name": "우레걸음",
+        "no": [
+         "corrupted"
+        ],
+        "n": [
+         [
+          "skill.triggered_thunderous_impact",
+          19
+         ]
+        ]
+       }
+      ]
      },
      {
       "name": "왕의 광분",
       "icon": "fury",
       "qty": "",
       "d": "용암 충격. 노 타락",
-      "p": "Fury_of_the_King"
+      "p": "Fury_of_the_King",
+      "trade": [
+       {
+        "name": "왕의 광분",
+        "no": [
+         "corrupted"
+        ],
+        "n": [
+         [
+          "skill.molten_crash",
+          19
+         ]
+        ]
+       }
+      ]
      }
     ],
     "mats": [
@@ -7878,7 +8107,36 @@
       "icon": "sapphire",
       "qty": "",
       "d": "스킬 속도, 원소 피해가 있고 버릴 옵션이 하나 있는 것",
-      "p": "Sapphire"
+      "p": "Sapphire",
+      "trade": [
+       {
+        "type": "사파이어",
+        "r": "rare",
+        "no": [
+         "corrupted",
+         "sanctified"
+        ],
+        "s": [
+         [
+          "3141070085"
+         ]
+        ],
+        "n": [
+         [
+          "970213192"
+         ]
+        ],
+        "x": [
+         [
+          "1604736568"
+         ],
+         [
+          "crafted.stat_1604736568"
+         ]
+        ]
+       }
+      ],
+      "look": "버려도 되는 옵션이 있는지는 직접 확인하세요."
      }
     ],
     "mats": [
@@ -7915,7 +8173,12 @@
       "icon": "amulet",
       "qty": "",
       "d": "",
-      "p": "Surefooted_Sigil"
+      "p": "Surefooted_Sigil",
+      "trade": [
+       {
+        "name": "굳건한 부적"
+       }
+      ]
      }
     ],
     "mats": [
@@ -7967,7 +8230,12 @@
       "icon": "amulet",
       "qty": "",
       "d": "",
-      "p": "Surefooted_Sigil"
+      "p": "Surefooted_Sigil",
+      "trade": [
+       {
+        "name": "굳건한 부적"
+       }
+      ]
      }
     ],
     "mats": [
