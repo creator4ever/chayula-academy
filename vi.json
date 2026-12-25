@@ -1341,5 +1341,16 @@
  "과대망상은 네 가지 할당 중 하나만 있어도 됩니다. 폭풍파괴자까지 있으면 더 좋습니다. 서리의 파도 +2 분광기도 추천합니다. 희귀 주얼과 같은 자리라 둘 중 하나만 넣습니다.": "Megalomaniac chỉ cần có một trong bốn passive này. Có thêm Stormbreaker thì càng tốt. Prism of Belief +2 Wave of Frost cũng đáng dùng. Nó dùng chung ô với Jewel Rare nên chỉ gắn một trong hai.",
  "과대망상은 네 가지 할당 중 하나만 있어도 됩니다. 폭풍파괴자까지 있으면 목걸이에 폭풍파괴자를 또 할당하지 마세요. 겹쳐도 한 번만 적용됩니다. 대신 목걸이에 전투 기량을 할당하면 됩니다. 이때는 충전 제어 젬에 퀄리티가 없어야 합니다.": "Megalomaniac chỉ cần có một trong bốn passive này. Nếu có thêm Stormbreaker thì đừng anoint Stormbreaker lên dây chuyền nữa, vì chỉ có tác dụng một lần. Hãy anoint Combat Prowess lên dây chuyền. Khi đó gem Charge Regulation không được có quality.",
  "마나 효율 할당 · 스킬 속도 · 원소 피해, 공격 속도": "Passive tiết kiệm Mana · Skill Speed · Elemental Damage, Attack Speed",
- "마나 효율 할당 · 스킬 속도 · 서리의 파도 +3": "Passive tiết kiệm Mana · Skill Speed · Wave of Frost +3"
+ "마나 효율 할당 · 스킬 속도 · 서리의 파도 +3": "Passive tiết kiệm Mana · Skill Speed · Wave of Frost +3",
+ "과대망상 찾기": "Cách tìm Megalomaniac",
+ "과대망상은 아래 네 가지 할당 중 하나만 있어도 됩니다. 모두 마나 부담을 줄여 줍니다.": "Megalomaniac chỉ cần có một trong bốn passive dưới đây. Tất cả đều giảm gánh nặng Mana.",
+ "과대망상은 하나만 장착할 수 있습니다.": "Chỉ gắn được một Megalomaniac.",
+ "고자본처럼 목걸이에 폭풍파괴자를 이미 할당했다면, 과대망상의 폭풍파괴자와 겹쳐도 한 번만 적용됩니다. 이때는 목걸이에 전투 기량을 할당하고, 충전 제어 젬에는 퀄리티가 없어야 합니다.": "Nếu đã anoint Stormbreaker lên dây chuyền như ngân sách cao thì không cộng dồn với Stormbreaker từ Megalomaniac, chỉ có tác dụng một lần. Khi đó hãy anoint Combat Prowess lên dây chuyền và gem Charge Regulation không được có quality.",
+ "공격의 소모 효율 15% 증가, 스킬의 마나 소모의 18%가 생명력 소모로 전환": "15% increased Cost Efficiency of Attacks, 18% of Skill Mana Costs Converted to Life Costs",
+ "효율적인 시전": "Efficient Casting",
+ "마나 재생 속도 15% 증가, 마나 소모 효율 20% 증가": "15% increased Mana Regeneration Rate, 20% increased Mana Cost Efficiency",
+ "정신 삭제": "Mind Eraser",
+ "마나 재생 속도 20% 증가, 마나 소모 효율 15% 증가": "20% increased Mana Regeneration Rate, 15% increased Mana Cost Efficiency",
+ "두뇌 폭풍": "Brain Storm",
+ "번개 피해 20% 증가, 마나 소모 효율 15% 증가": "20% increased Lightning Damage, 15% increased Mana Cost Efficiency"
 }
