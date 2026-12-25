@@ -333,8 +333,6 @@
 "쿨레막의 손아귀": "Grip of Kulemak",
 "회피의 N%와 동일한 튕겨내기 평점": "Gain Deflection Rating equal to N% of Evasion Rating",
 "심연의 소진 적 처치 시 맹공 획득": "Onslaught khi giết quái bị Abyssal Wasting",
-"동결 축적, 감전의 강도": "Freeze Buildup, Magnitude of Shock",
-"정신력당 공격 속도, 에너지 보호막": "Attack Speed theo Spirit, Energy Shield",
 "매핑은 대부분 왕의 광분으로 정리해서 육척봉의 맹공이 잘 터지지 않습니다. 그래서 맹공을 반지에서 챙깁니다.": "Fury of the King dọn gần hết map, nên Onslaught trên Quarterstaff hiếm khi kích hoạt. Vì vậy Onslaught để ở nhẫn.",
 "거래소에서 '심연의 소진의 영향을 받는 적 처치 시 #% 확률로 3초 동안 맹공 획득'으로 검색합니다.": "Trên trade, tìm '#% chance to gain Onslaught for 3 seconds when you kill an enemy affected by Abyssal Wasting'.",
 "쿨레막 유지, 또는 정신력 + 공속 조합": "Giữ Kulemak, hoặc setup Spirit + Attack Speed",
@@ -876,5 +874,8 @@
 "메드베드의 살상을 쓸 때 나가는 생명력을 줄여 줍니다. 비싸면 테인 그라넬의 숙련의 룬을 그대로 써도 됩니다.": "Giảm lượng Life mất khi dùng Medved's Felling. Nếu quá đắt, cứ giữ Thane Grannell's Rune of Mastery.",
 "투구 룬": "Rune mũ",
 "이쉬타의 우상 + 부족한 저항 룬": "Idol of Eeshta + rune cho Resistance còn thiếu",
-"소모 효율이 15% 증가합니다. 메드베드의 살상을 쓴다면 필수입니다.": "Cho 15% increased Cost Efficiency. Bắt buộc nếu dùng Medved's Felling."
+"소모 효율이 15% 증가합니다. 메드베드의 살상을 쓴다면 필수입니다.": "Cho 15% increased Cost Efficiency. Bắt buộc nếu dùng Medved's Felling.",
+"심연의 소진의 영향을 받은 대상에 대한 이동 불가 축적": "Immobilisation buildup against targets affected by Abyssal Wasting",
+"정신력당 공격 속도, 감전의 강도": "Attack Speed theo Spirit, Magnitude of Shock",
+"에너지 보호막 최대치 (수치 또는 %)": "Maximum Energy Shield (số cố định hoặc %)"
 }
