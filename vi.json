@@ -1382,15 +1382,17 @@
  "과대망상이 없을 때": "Khi không có Megalomaniac",
  "저항이 남으니 반지를 생명력 흡수, 매찬으로 바꿉니다. 과대망상이 없으면 마나 흡수도 챙깁니다.": "Resistance đã dư nên đổi nhẫn sang Life Leech và Item Rarity. Nếu không có Megalomaniac thì lấy thêm Mana Leech.",
  "희귀 반지를 고릅니다. 저자본은 흡수가 하나 붙은 것을 삽니다. 고자본은 생명력 흡수가 붙은 것을 사고, 과대망상이 없으면 마나 흡수까지 붙은 것을 삽니다. 아이템 레벨 65 이상, 접두가 한 칸 이상 빈 것이어야 합니다.": "Chọn nhẫn Rare. Ngân sách thấp thì mua cái có một loại Leech. Ngân sách cao thì mua cái có Life Leech, và có cả Mana Leech nếu không có Megalomaniac. Cần item level 65 trở lên và còn ít nhất một prefix trống.",
- "마나 흡수와 과대망상은 하나만 챙기면 됩니다": "Mana Leech và Megalomaniac chỉ cần một",
  "과대망상 장착": "Gắn Megalomaniac",
  "반지에 원하는 옵션": "Nhẫn dòng tùy ý",
  "반지에 마나 흡수": "Mana Leech trên nhẫn",
  "과대망상은 선택": "Megalomaniac tùy chọn",
- "둘 중 하나로 마나를 감당하면 다른 쪽 자리가 자유로워집니다.": "Một thứ đã lo được Mana thì chỗ còn lại được tự do.",
  "98레벨 이상: 아무것도 빼지 않고 찍습니다.": "Level 98 trở lên: lấy luôn, không cần bỏ gì.",
  "마나 재생 속도 증가가 플라스크 회복량에도 적용됩니다. 97레벨은 선회 공격 1포인트를 빼고 찍고, 98레벨부터는 그냥 찍습니다. 97레벨이 안 되면 육척봉 속도와 선회 공격 대신 찍습니다.": "Mana Regeneration Rate tăng thêm cũng áp dụng cho lượng hồi của flask. Ở level 97, bỏ 1 điểm Whirling Assault để lấy. Từ level 98 thì lấy luôn. Dưới level 97 thì lấy thay cho Quarterstaff Speed và Whirling Assault.",
  "스타터 때는 분화구 피해가 부족해 뺐지만, 스펙이 오르고 왕의 광분 스킬의 균열과 서로 이어지는 시너지가 있어서 다시 넣었습니다.": "Lúc mới chơi Crater thiếu sát thương nên bỏ ra. Giờ đồ đã tốt hơn và khe nứt của nó nối với khe nứt từ skill của Fury of the King nên đưa vào lại.",
  "97레벨: {선회 공격} 1포인트를 빼고 찍습니다.": "Level 97: bỏ 1 điểm {Whirling Assault} để lấy.",
- "97레벨 미만: {육척봉 속도}와 {선회 공격} 대신 찍습니다.": "Dưới level 97: lấy thay cho {Quarterstaff Speed} và {Whirling Assault}."
+ "97레벨 미만: {육척봉 속도}와 {선회 공격} 대신 찍습니다.": "Dưới level 97: lấy thay cho {Quarterstaff Speed} và {Whirling Assault}.",
+ "마나 흡수와 과대망상은 상황에 맞게 하나만 챙기면 됩니다": "Mana Leech và Megalomaniac chỉ cần chọn một theo tình huống",
+ "대탐험을 주로 하면 마나 착취 속성이 많이 나와서 과대망상을 추천합니다. 그렇지 않으면 마나 흡수를 추천합니다.": "Nếu chủ yếu chạy Grand Expedition thì hay gặp dòng Siphons Mana, nên khuyên dùng Megalomaniac. Nếu không thì khuyên dùng Mana Leech.",
+ "대탐험 위주": "Chủ yếu Grand Expedition",
+ "그 외": "Còn lại"
 }
