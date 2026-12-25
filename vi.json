@@ -83,7 +83,6 @@
 "은 · 금 · 비스무트 · 중복 1개": "Silver · Gold · Bismuth · 1 cái trùng",
 "은 + 금 + 비스무트": "Silver + Gold + Bismuth",
 "하나는 중복 옵션": "Một trong số đó bị trùng",
-"유산 효과 45% 이상": "45% or higher increased effect của các Legacy",
 "은으로 공격 속도를, 비스무트로 원소 저항을 얻습니다. 저항이 남으면 다른 부위에서 매찬을 더 챙기고, 패시브의 공속 노드를 줄여 피해를 늘립니다.": "Silver cho Attack Speed, Bismuth cho Elemental Resistance. Khi dư Resistance, lấy thêm Item Rarity ở các ô khác và giảm passive Attack Speed để tăng sát thương.",
 "회피 + 에너지 보호막 · 저항": "Evasion + Energy Shield · Resistance",
 "회피 + 에너지 보호막 베이스": "Đồ base Evasion + Energy Shield",
@@ -879,5 +878,6 @@
 "정신력당 공격 속도, 감전의 강도": "Attack Speed theo Spirit, Magnitude of Shock",
 "에너지 보호막 최대치 (수치 또는 %)": "Maximum Energy Shield (số cố định hoặc %)",
 "소켓 제한 없음 (타락 주의)": "Không giới hạn số socket (cẩn thận đồ corrupted)",
-"소켓 제한 없이 찾으면 매물이 더 많습니다. 대신 타락한 투구는 소켓을 더 뚫을 수 없으니, 소켓이 2개보다 적으면 타락하지 않은 것만 사세요. 모자란 소켓은 숙련공의 오브로 뚫습니다.": "Tìm không giới hạn số socket sẽ có nhiều món hơn. Nhưng mũ corrupted thì không thêm socket được nữa, nên nếu có ít hơn 2 socket thì chỉ mua món uncorrupted. Socket còn thiếu thì thêm bằng Artificer's Orb."
+"소켓 제한 없이 찾으면 매물이 더 많습니다. 대신 타락한 투구는 소켓을 더 뚫을 수 없으니, 소켓이 2개보다 적으면 타락하지 않은 것만 사세요. 모자란 소켓은 숙련공의 오브로 뚫습니다.": "Tìm không giới hạn số socket sẽ có nhiều món hơn. Nhưng mũ corrupted thì không thêm socket được nữa, nên nếu có ít hơn 2 socket thì chỉ mua món uncorrupted. Socket còn thiếu thì thêm bằng Artificer's Orb.",
+"유산 효과 40% 이상": "40% or higher increased effect của các Legacy"
 }
