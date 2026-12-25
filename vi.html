@@ -400,7 +400,9 @@ const play=(i,t,b)=>{const id=D.videos[i].id;if(pf?.isConnected&&pf.parentNode==
  const y=b.getBoundingClientRect(),top=$('.top').offsetHeight;if(y.top<top||y.bottom>innerHeight)scrollBy({top:y.top-top-8,behavior:'smooth'})};
 const mark=t=>{const bx=pf?.closest('.stg,.box');if(!bx)return;const L=$$('.ch a',bx),k=L.filter(a=>+a.dataset.v.split(',')[1]<=t+.5).pop();if(!k||k.classList.contains('now'))return;L.forEach(a=>{a.classList.toggle('now',a==k);a==k?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')});const u=k.closest('.ch');if(u.scrollHeight>u.clientHeight)u.scrollTop+=k.getBoundingClientRect().top-u.getBoundingClientRect().top-u.clientHeight/2+16};
 addEventListener('message',m=>{if(m.origin!=YT||!pf||m.source!=pf.contentWindow)return;try{const j=JSON.parse(m.data);pf.live=true;const t=j.info?.currentTime;if(typeof t=='number')mark(t)}catch{}});
-addEventListener('hashchange',()=>{if(tab()!='set'&&pf?.closest('#vs'))cmd('pauseVideo');draw();$('#tabs [aria-current]')?.scrollIntoView({block:'nearest',inline:'center'});jump()});
+// 링크로 옮기면 그 항목으로 가고, 뒤로 가기로 돌아오면 보던 자리로 간다.
+const pos={};let go=0;addEventListener('click',v=>{const a=v.target.closest?.('a[href^="#"]');if(a&&a.getAttribute('href')!=location.hash){pos[location.hash]=scrollY;go=1}},true);
+addEventListener('hashchange',()=>{if(tab()!='set'&&pf?.closest('#vs'))cmd('pauseVideo');draw();$('#tabs [aria-current]')?.scrollIntoView({block:'nearest',inline:'center'});const y=go?null:pos[location.hash];go=0;y==null?jump():scrollTo(0,y)});
 document.addEventListener('change',ev=>{const h=ev.target.dataset.h;if(!h)return;ev.target.checked?have.add(h):have.delete(h);store('have',[...have].join(','));draw();$(`[data-h="${h}"]`).focus()});
 document.addEventListener('click',ev=>{
  const f=s=>ev.target.closest(s),m=f('[data-m]'),o=f('[data-o]'),c=f('[data-c]'),v=f('[data-v]'),p=f('.pic');
@@ -420,6 +422,6 @@ $('#dlg').addEventListener('click',()=>$('#dlg').close());
 const tr=(x,M)=>typeof x=='string'?(M[x]??x).replace('poe.ninja/ko/','poe.ninja/'):Array.isArray(x)?x.map(y=>tr(y,M)):x&&typeof x=='object'?Object.fromEntries(Object.entries(x).map(([k,v])=>[M[k]??k,tr(v,M)])):x;
 Promise.all(['build.json','vi.json'].map(f=>fetch(f,{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}))).then(([j,M])=>{D=tr(j,M);pick(0);A.boot();seen=store('seen')||'';
  const nw=D.versions.filter(v=>seen&&v.date>seen);if(nw.length){$('#since').hidden=false;$('#since .w').innerHTML=`Thay đổi từ lần ghé trước: ${nw.map(v=>e(v.title)).join(', ')} <a href="#changes">Xem</a>`}
- store('seen',D.versions[0].date);$('#vs').innerHTML=vids();draw();notice();if(/gems|passive/.test(location.hash))jump()}).catch(()=>{$('#main').textContent='Không tải được thông tin build. Hãy tải lại trang.'});
+ store('seen',D.versions[0].date);$('#vs').innerHTML=vids();draw();notice();if(/gems|passive|c-/.test(location.hash))jump()}).catch(()=>{$('#main').textContent='Không tải được thông tin build. Hãy tải lại trang.'});
 }
 </script><script>if(location.hostname=='creator4ever.github.io'&&!window.ADMIN)document.head.append(Object.assign(document.createElement('script'),{src:'stat.js',defer:true}))</script></body></html>
