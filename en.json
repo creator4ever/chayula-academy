@@ -1043,7 +1043,6 @@
  "희귀 주얼: 원소 피해, 공격 속도, 상태 이상 강도": "Rare Jewel: Elemental Damage, Attack Speed, Magnitude of Ailments",
  "희귀 주얼: 처치 시 마나 회복(마나가 모자랄 때)": "Rare Jewel: Recover Mana on Kill (if you run out of Mana)",
  "자유의 대가는 공격의 소모 효율을 15% 올리고 마나 소모의 18%를 생명력으로 돌려서, 레벨이 오른 서리의 파도의 마나를 감당하게 해 줍니다. 패시브가 바뀌어 피해가 충분하므로 살점 도가니는 뺐습니다.": "Price of Freedom gives Attacks 15% Cost Efficiency and turns 18% of Mana costs into Life costs, which lets you afford the higher-level Wave of Frost. The new passives give enough damage, so Flesh Crucible is out.",
- "과대망상은 자유의 대가만 있으면 됩니다. 다른 할당은 없어도 됩니다.": "Megalomaniac only needs Price of Freedom. The other allocated passives do not matter.",
  "영상에서 쓰는 믿음의 분광기": "The Prism of Belief used in the video",
  "믿음의 분광기: 서리의 파도 스킬 레벨 +3": "Prism of Belief: +3 to Level of Wave of Frost",
  "희귀 주얼 자리에 믿음의 분광기를 넣어 서리의 파도 레벨을 올립니다. 비싸고 필수는 아닙니다. 주력 피해는 천둥 같은 충격입니다.": "Prism of Belief takes the Rare Jewel's place and raises the level of Wave of Frost. It is expensive and not required. Your main damage is Thunderous Impact.",
@@ -1263,7 +1262,6 @@
  "희귀 주얼, 믿음의 분광기 (서리의 파도 +2)": "Rare Jewel, Prism of Belief (+2 Wave of Frost)",
  "서리의 파도 +2 분광기도 추천합니다. 희귀 주얼과 같은 자리라 둘 중 하나만 넣습니다.": "Prism of Belief with +2 Wave of Frost is also recommended. It goes in the same socket as the Rare Jewel, so use only one of them.",
  "추천: 믿음의 분광기, 서리의 파도 스킬 레벨 +2 (희귀 주얼 대신)": "Recommended: Prism of Belief with +2 to Level of Wave of Frost (instead of the Rare Jewel)",
- "과대망상은 자유의 대가만 있으면 됩니다. 다른 할당은 없어도 됩니다. 서리의 파도 +2 분광기도 추천합니다. 희귀 주얼과 같은 자리라 둘 중 하나만 넣습니다.": "Megalomaniac only needs Price of Freedom. The other allocated passives do not matter. Prism of Belief with +2 Wave of Frost is also recommended. It goes in the same socket as the Rare Jewel, so use only one of them.",
  "원소 피해, 공격 속도, 상태 이상 강도를 챙깁니다. 서리의 파도 +2 분광기도 추천합니다. 희귀 주얼과 같은 자리라 둘 중 하나만 넣습니다.": "Get Elemental Damage, Attack Speed and Magnitude of Ailments. Prism of Belief with +2 Wave of Frost is also recommended. It goes in the same socket as the Rare Jewel, so use only one of them.",
  "고자본 믿음의 분광기, 저자본 희귀 주얼 또는 서리의 파도 +2 분광기.": "Prism of Belief on High Budget, Rare Jewel or +2 Wave of Frost Prism of Belief on Low Budget.",
  "고자본 믿음의 분광기, 저자본 희귀 주얼 또는 서리의 파도 +2 분광기. 서리의 파도 +3 분광기는 사재기로 값이 올랐습니다. 꼭 당장 사지 마시고 천천히 사세요.": "Prism of Belief on High Budget, Rare Jewel or +2 Wave of Frost Prism of Belief on Low Budget. Prism of Belief with +3 Wave of Frost has gone up in price because people are hoarding it. Do not buy it right away. Take your time.",
@@ -1337,5 +1335,9 @@
  "물리 공격 피해의 #%를 생명력으로 흡수": "Leech #% of Physical Attack Damage as Life",
  "발견하는 아이템 희귀도 #% 증가": "#% increased Rarity of Items found",
  "카오스 저항 #%": "#% to Chaos Resistance",
- "# 빈 접미어 속성 부여": "# Empty Suffix Modifiers"
+ "# 빈 접미어 속성 부여": "# Empty Suffix Modifiers",
+ "추천: 과대망상에 폭풍파괴자까지 할당된 것 (적에게 걸린 원소 상태 이상 유형 하나당 피해 20% 증가)": "Recommended: Megalomaniac that also allocates Stormbreaker (20% increased Damage for each type of Elemental Ailment on Enemy)",
+ "과대망상은 자유의 대가가 필수이고, 폭풍파괴자까지 있으면 더 좋습니다. 서리의 파도 +2 분광기도 추천합니다. 희귀 주얼과 같은 자리라 둘 중 하나만 넣습니다.": "Megalomaniac must have Price of Freedom. It is even better if it also has Stormbreaker. Prism of Belief with +2 Wave of Frost is also recommended. It goes in the same socket as the Rare Jewel, so use only one of them.",
+ "과대망상은 자유의 대가가 필수입니다. 폭풍파괴자까지 있으면 목걸이에 폭풍파괴자를 또 할당하지 마세요. 겹쳐도 한 번만 적용됩니다. 대신 목걸이에 전투 기량을 할당하면 됩니다. 이때는 충전 제어 젬에 퀄리티가 없어야 합니다.": "Megalomaniac must have Price of Freedom. If it also has Stormbreaker, do not anoint Stormbreaker on your amulet as well. It only applies once. Anoint Combat Prowess on the amulet instead. In that case Charge Regulation must have no quality.",
+ "과대망상 + 폭풍파괴자": "Megalomaniac + Stormbreaker"
 }
