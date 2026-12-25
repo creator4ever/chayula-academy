@@ -210,6 +210,8 @@ const T=(()=>{
  const w=id=>set[id];
  // 기름 부음: 예전 영상은 anoint 노드 하나, 최신 세팅은 anoints [[노드, '저자본'], ...]
  const oil=()=>cur.anoints||(cur.anoint?[[cur.anoint,'']]:[]),isOil=i=>oil().some(a=>a[0]==i);
+ // 트리의 보라색 표시는 지금 고른 예산의 노드에만 한다. 순서는 [저자본, 고자본]
+ const mark=()=>{const l=oil();return(l.length>1?[l[mode=='high'?1:0]]:l).map(a=>a[0]).filter(i=>N[i])};let md0;
  const info=id=>{const n=N[id],t=cur;let name=n[4],st=n[5].map(i=>R.text[i]),icon=n[3];const o=t.var[id]&&R.ov[t.var[id]],k=(R.cls[t.asc]||[])[1]?.[id];
   if(k&&R.ov[k])[icon,name,st]=[R.ov[k][0],R.ov[k][1],R.ov[k][2].map(i=>R.text[i])];
   if(o)[icon,name,st]=[icon,`${name}: ${o[1]}`,o[2].map(i=>R.text[i])];
@@ -221,7 +223,7 @@ const T=(()=>{
   vis=Object.keys(N).filter(i=>!N[i][7]||N[i][7]==t.asc).map(Number)};
  const mine=()=>cur.nodes.filter(i=>N[i]);
  const X=v=>(v-x)*s+W/2,Y=v=>(v-y)*s+H/2;
- const fit=()=>{const p=mine().map(i=>N[i]),a=p.map(n=>n[0]),b=p.map(n=>n[1]),l=Math.min(...a),r=Math.max(...a),t=Math.min(...b),u=Math.max(...b);x=(l+r)/2;y=(t+u)/2;const pd=Math.min(64,W*.12);s=Math.min((W-pd*2)/(r-l),(H-84)/(u-t));fitted=1};
+ const fit=()=>{const p=mine().concat(mark()).map(i=>N[i]),a=p.map(n=>n[0]),b=p.map(n=>n[1]),l=Math.min(...a),r=Math.max(...a),t=Math.min(...b),u=Math.max(...b);x=(l+r)/2;y=(t+u)/2;const pd=Math.min(64,W*.12);s=Math.min((W-pd*2)/(r-l),(H-84)/(u-t));fitted=1};
  const rad=id=>{const k=N[id][2];return Math.max(RAD[k]*s,MIN[k]*(set[id]==null?.55:set[id]?1.25:1))};
  const on=id=>set[id]!=null&&(!set[id]||!view||set[id]==view);
  const paint=()=>{if(!c||!R||!W)return;cancelAnimationFrame(raf);raf=requestAnimationFrame(render)};
@@ -237,8 +239,8 @@ const T=(()=>{
    c.beginPath();c.arc(p,q,r,0,7);c.fillStyle=r<5?o?col:'#2c3234':'#0b0d0e';c.fill();
    const ic=R.icons[info(i).icon];if(ic&&r>=5&&img.naturalWidth){c.save();c.beginPath();c.arc(p,q,r*.9,0,7);c.clip();c.globalAlpha=o?1:.38;if(k==5||k==4)c.globalAlpha*=.7;c.drawImage(img,ic[0],ic[1],ic[2],ic[2],p-r*.9,q-r*.9,r*1.8,r*1.8);c.restore()}
    c.beginPath();c.arc(p,q,r,0,7);c.strokeStyle=hot==i?'#fff':col;c.lineWidth=hot==i?3:o?Math.max(1.5,r*(z?.24:.14)):1;c.stroke();
-   if(isOil(i)){c.beginPath();c.arc(p,q,r+5,0,7);c.strokeStyle='#c78bff';c.lineWidth=3;c.stroke()}};
-  vis.forEach(i=>set[i]==null&&!isOil(i)&&node(i));vis.forEach(i=>(set[i]===0||isOil(i))&&node(i));vis.forEach(i=>set[i]&&node(i));
+   if(mk.includes(i)){c.beginPath();c.arc(p,q,r+5,0,7);c.strokeStyle='#c78bff';c.lineWidth=3;c.stroke()}};
+  const mk=mark();vis.forEach(i=>set[i]==null&&!mk.includes(i)&&node(i));vis.forEach(i=>(set[i]===0||mk.includes(i))&&node(i));vis.forEach(i=>set[i]&&node(i));
   };
  const hit=(px,py)=>{let b,bd=1e9;for(const i of vis){const n=N[i],d=Math.hypot(X(n[0])-px,Y(n[1])-py)-rad(i);if(d<(set[i]==null&&s<.06?0:6)&&d<bd){bd=d;b=i}}return b};
  const card=i=>{const f=info(i),z=set[i],un=z==null;return `<b>${e(f.name)}</b><small>${K[f.kind]}${isOil(i)?` · <span class="an">${oil().find(a=>a[0]==i)[1]} アミュレットにアノイント</span>`:un?' · 取らない':''}</small>${un?'':wb(z)}${f.st.length?`<ul>${f.st.map(t=>`<li>${e(t)}</li>`).join('')}</ul>`:''}${f.rec.length?`<div class="em"><small>アノイントに必要な液化した感情</small>${f.rec.map(r=>`<span><i style="background-position:${-r*32}px 0"></i>${e(R.emo[r])}</span>`).join('')}</div>`:''}`};
@@ -264,7 +266,7 @@ const T=(()=>{
  const head=()=>{$$('[data-w]',el).forEach(b=>b.setAttribute('aria-pressed',b.dataset.w==view));const q=k=>mine().filter(i=>set[i]===k).length;$('.lg',el).innerHTML=`<i class="k0"></i>共通 ${q(0)} <i class="k1"></i>武器 1 ${q(1)} <i class="k2"></i>武器 2 ${q(2)}${oil().length?` <i class="k3"></i>アノイント`:''}`};
  const find=n=>mine().concat(oil().map(a=>a[0])).find(i=>N[i][4]==n&&N[i][2]>1);
  return{load,
-  mount(){const h=$('#tree');if(!h||!R)return;if(!el)make();h.replaceWith(el);el.id='tree';const fk=JSON.stringify(cur);if(from!=fk){from=fk;fitted=0;show(null)}head();size();if(!fitted&&W)fit();paint()},
+  mount(){const h=$('#tree');if(!h||!R)return;if(!el)make();h.replaceWith(el);el.id='tree';const fk=JSON.stringify(cur);if(from!=fk){from=fk;fitted=0;show(null)}if(md0!=mode){md0=mode;if(fitted==1)fitted=0}head();size();if(!fitted&&W)fit();paint()},
   focus(n){const i=find(n);if(!i)return;if(set[i]&&view&&view!=set[i]){view=0;head()}s=Math.max(s,.2);x=N[i][0];fitted=2;y=N[i][1]+(W<600?H*.24/s:0);const r=el.getBoundingClientRect();if(r.top<50||r.top>innerHeight*.5)el.scrollIntoView({block:'start'});show(i,W/2,H/2)},
   ic:n=>{const i=R&&find(n),q=i&&R.icons[info(i).icon];return q?`<i class="ti" style="background-position:${-q[0]*28/q[2]}px ${-q[1]*28/q[2]}px;background-size:${1176*28/q[2]}px auto"></i>`:''},
   big:k=>R?[...new Set(mine().filter(i=>set[i]==k&&(N[i][2]==2||N[i][2]==3)).map(i=>N[i][4]))]:[],
@@ -282,7 +284,7 @@ const parts=(s,l=[])=>{const p=s.split(/, |、/);return l.length&&l.length==p.le
 const vis=v=>`${v.one?(u=>`<p class="ol1"><a class="bt m" href="${u}" target="_blank" rel="noopener">画像1枚で見る</a><a class="bt" href="${u}" download>画像を保存</a></p>`)('https://creator4ever.github.io/chayula-academy/img/'+v.one+(LC=='ko'?'':'-'+LC)+'.jpg'):''}<div class="vis">${v.grp.map(([n,s],g)=>{let k='';return `<div class="vg g${g}"><h3><b>${e(n)}</b><span>${e(s)}</span></h3><div class="vl">${v.ch.map((c,i)=>(c.g??2)!=g?'':(c.k&&c.k!=k?(k=c.k,`<h4>${e(k)}</h4>`):'')+`<div class="vc">${A.ins(v.ch,i)}<div class="vh1">${ic(c.ic)}<b>${e(c.a)}</b></div><div class="ba">${A.clean(c.f)?`<div class="b4"><small>${e(D.meta.old)}</small>${parts(c.f,c.fi)}</div><i>→</i>`:''}<div class="af"><small>${e(D.meta.ver)}</small>${parts(c.t,c.ti)}</div></div><p class="d">${e(c.w)}${A.del(c)}</p></div>`).join('')}</div></div>`}).join('')}</div>`;
 const V={
 set:()=>`<div class="set"><div class="dollbox">${doll()}</div><div class="list gl">${C.gear.map(row).join('')}</div></div>
-<h2 id="g">スキルジェム<small>${C.gemTip?e(C.gemTip):'重要な順です。武器 1 はクォータースタッフ、武器 2 は王の怒りを持ったときに使うスキルです'}${mode=='high'?'。黄色の文字は高予算で変わるサポートジェム':''}</small></h2><div class="gg">${C.gems.map((g,gi)=>{const s=mode=='high'&&g.high||g.s;return `<div class="g"><div class="gh">${ic(D.ref[g.g]?.[0])}<div><b>${e(g.g)}</b>${tag(g.chg)}${wb(g.w||0).replace('>',` data-gw="${gi}">`)}<small><span class="key">${e(g.press)}</span> · ${/^\d/.test(g.lv)?'レベル ':''}${e(g.lv)}</small></div></div><ul>${s.map(x=>`<li class="${g.s.includes(x)?'':'x'}">${lk(x)}${(k=>k?`<span class="d">(${e(k[1])})</span>`:'')(mode!='high'&&g.cond?.find(k=>k[0]==x))}</li>`).join('')||'<li class="d">サポートジェムなし</li>'}</ul><p class="d">${e(g.why)}${g.note?` <b>${e(g.note)}</b>`:''}</p></div>`}).join('')}</div>
+<h2 id="g">スキルジェム<small>${C.gemTip?e(C.gemTip):'重要な順です。武器 1 はクォータースタッフ、武器 2 は王の怒りを持ったときに使うスキルです'}${mode=='high'?'。黄色の文字は高予算で変わるサポートジェム':''}</small></h2><div class="gg">${C.gems.map((g,gi)=>{const s=mode=='high'&&g.high||g.s;return `<div class="g"><div class="gh">${ic(D.ref[g.g]?.[0])}<div><b>${e(g.g)}</b>${tag(g.chg)}${wb(g.w||0).replace('>',` data-gw="${gi}">`)}<small><span class="key">${e(g.press)}</span> · ${(l=>(/^\d/.test(l)?'レベル ':'')+e(l))(mode=='high'&&g.lvh||g.lv)}</small></div></div><ul>${s.map(x=>`<li class="${g.s.includes(x)?'':'x'}">${lk(x)}${(k=>k?`<span class="d">(${e(k[1])})</span>`:'')(mode!='high'&&g.cond?.find(k=>k[0]==x))}</li>`).join('')||'<li class="d">サポートジェムなし</li>'}</ul><p class="d">${e(g.why)}${g.note?` <b>${e(g.note)}</b>`:''}</p></div>`}).join('')}</div>
 ${passive()}
 <h2>いつ何を押すか</h2><table class="st"><tbody>${C.combo.map((c,i)=>`<tr><th>${A.ins(C.combo,i)}${e(c.when)}</th><td class="seq">${c.do.map(x=>`<b>${e(x)}</b>`).join('')}<div class="d">${e(c.d)} ${vl(c.v)}</div>${A.del(c)}</td></tr>`).join('')}</tbody></table>${A.add(C.combo)}
 <h2>仕組み</h2><ol class="box step">${C.loop.map(l=>`<li><span><b>${e(l.t)}.</b> <span class="d">${e(l.d)}</span></span></li>`).join('')}</ol>`,
