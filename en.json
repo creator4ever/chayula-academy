@@ -1373,7 +1373,20 @@
  "라비앙가의 혼백 회복량 증가": "Lavianga's Spirits recovers more",
  "천공의 혼합물은 명상으로 오른 마나 재생 속도를 플라스크 회복량에도 적용합니다.": "Celestial Concoction applies the Mana Regeneration Rate from Clarity to your flask recovery too.",
  "천공의 혼합물 위치: 패시브 트리 위쪽 1시 방향, 과대망상을 넣는 주얼 홈 바로 왼쪽입니다.": "Where to find Celestial Concoction: near the top of the passive tree, at 1 o'clock, just left of the jewel socket that holds Megalomaniac.",
- "반지 옵션이 자유로워집니다": "Your rings open up",
- "원하는 다른 옵션": "Any other modifier you want",
- "이렇게 맞추면 반지에서 마나 흡수를 빼도 됩니다.": "With this setup you can drop Mana Leech from your rings."
+ "과대망상은 반지에 마나 흡수가 없을 때만 필수입니다": "Megalomaniac is only required when your ring has no Mana Leech",
+ "과대망상은 반지에 마나 흡수가 없을 때만 필수입니다.": "Megalomaniac is only required when your ring has no Mana Leech.",
+ "흡수 + 아이템 희귀도 반지": "Ring with Leech + Item Rarity",
+ "마나 흡수 (과대망상이 없을 때)": "Mana Leech (without Megalomaniac)",
+ "고자본은 장갑에 흡수를 넣을 자리가 없어서 반지에서 챙깁니다. 마나 흡수와 과대망상은 둘 중 하나만 있으면 됩니다. 나머지는 매찬이나 원하는 옵션이면 됩니다. 번개 피해는 없어도 됩니다.": "On High Budget there is no room for Leech on the gloves, so it goes on the ring. You only need one of Mana Leech or Megalomaniac. The rest can be Item Rarity or whatever you like. You do not need Lightning Damage.",
+ "생명력 흡수 · 마나 흡수 또는 과대망상 · 아이템 희귀도": "Life Leech · Mana Leech or Megalomaniac · Rarity of Items found",
+ "과대망상이 있을 때": "With Megalomaniac",
+ "과대망상이 없을 때": "Without Megalomaniac",
+ "저항이 남으니 반지를 생명력 흡수, 매찬으로 바꿉니다. 과대망상이 없으면 마나 흡수도 챙깁니다.": "You now have Resistances to spare, so change the ring to Life Leech and Item Rarity. Without Megalomaniac, get Mana Leech too.",
+ "희귀 반지를 고릅니다. 저자본은 흡수가 하나 붙은 것을 삽니다. 고자본은 생명력 흡수가 붙은 것을 사고, 과대망상이 없으면 마나 흡수까지 붙은 것을 삽니다. 아이템 레벨 65 이상, 접두가 한 칸 이상 빈 것이어야 합니다.": "Pick a Rare ring. For Low Budget, buy one with one Leech. For High Budget, buy one with Life Leech, and with Mana Leech too if you have no Megalomaniac. It must be item level 65 or higher with at least one open prefix.",
+ "마나 흡수와 과대망상은 하나만 챙기면 됩니다": "You only need Mana Leech or Megalomaniac",
+ "과대망상 장착": "Use Megalomaniac",
+ "반지에 원하는 옵션": "Any ring modifier",
+ "반지에 마나 흡수": "Mana Leech on ring",
+ "과대망상은 선택": "Megalomaniac optional",
+ "둘 중 하나로 마나를 감당하면 다른 쪽 자리가 자유로워집니다.": "Once one of them covers your Mana, the other slot is free."
 }
