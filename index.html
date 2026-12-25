@@ -178,7 +178,7 @@ const trade=t=>{const c=A.clean,st=off=>([id,min])=>({id:/\./.test(id)?id:'expli
  if(t.cat||t.r||t.il)F.type_filters=box([['category',t.cat],['rarity',t.r],['ilvl',t.il]].filter(o=>o[1]).map(([k,v])=>[k,k=='ilvl'?{min:v}:{option:v}]));
  if(t.f)F.equipment_filters=box(Object.entries(t.f).map(([k,min])=>[k,{min}]));
  if(t.no)F.misc_filters=box(t.no.map(k=>[k,{option:'false'}]));
- const q={query:{status:{option:'securable'},...(t.name?{name:c(t.name)}:{}),...(t.type?{type:c(t.type)}:{}),stats:[...(t.w?[{type:'weight',value:{min:t.w.min},filters:[...t.w.s.map(id=>[id]).map(st()),...(t.w.n||[]).map(id=>[id]).map(st(1))].map(o=>({...o,value:{weight:1}}))}]:[]),{type:'and',filters:[...(t.s||[]).map(st()),...(t.n||[]).map(st(1))]},...(t.x?[{type:'not',filters:t.x.map(st())}]:[])],filters:F},sort:{price:'asc'}};
+ const q={query:{status:{option:'securable'},...(t.name?{name:c(t.name)}:{}),...(t.type?{type:c(t.type)}:{}),stats:[...(t.w?[{type:'weight',value:{min:t.w.min},filters:[...t.w.s.map(id=>[id]).map(st()),...(t.w.n||[]).map(id=>[id]).map(st(1))].map(o=>({...o,value:{weight:1}}))}]:[]),{type:'and',filters:[...(t.s||[]).map(st()),...(t.n||[]).map(st(1))]},...(t.o?[{type:'count',value:{min:t.o.min},filters:t.o.s.map(st())}]:[]),...(t.x?[{type:'not',filters:t.x.map(st())}]:[])],filters:F},sort:{price:'asc'}};
  return `${SHOP[LC]}/trade2/search/poe2/${encodeURIComponent(D.meta.league)}?q=${encodeURIComponent(JSON.stringify(q))}`};
 const tb=t=>`<a class="cp" href="${e(trade(t))}" target="_blank" rel="noopener">${t.t?`<b>${e(t.t)}</b>: `:''}거래소에서 검색하기</a>`;
 // 꺼진 채로 들어가는 옵션(n)을 단추 밑에 적는다. 거래소에 보이는 옵션 이름은 build.json 의 stat 에 있다.

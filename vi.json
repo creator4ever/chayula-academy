@@ -1339,5 +1339,7 @@
  "추천: 과대망상에 폭풍파괴자까지 할당된 것 (적에게 걸린 원소 상태 이상 유형 하나당 피해 20% 증가)": "Nên dùng: Megalomaniac có thêm Stormbreaker (20% increased Damage for each type of Elemental Ailment on Enemy)",
  "과대망상은 자유의 대가가 필수이고, 폭풍파괴자까지 있으면 더 좋습니다. 서리의 파도 +2 분광기도 추천합니다. 희귀 주얼과 같은 자리라 둘 중 하나만 넣습니다.": "Megalomaniac bắt buộc có Price of Freedom, có thêm Stormbreaker thì càng tốt. Prism of Belief +2 Wave of Frost cũng đáng dùng. Nó dùng chung ô với Jewel Rare nên chỉ gắn một trong hai.",
  "과대망상은 자유의 대가가 필수입니다. 폭풍파괴자까지 있으면 목걸이에 폭풍파괴자를 또 할당하지 마세요. 겹쳐도 한 번만 적용됩니다. 대신 목걸이에 전투 기량을 할당하면 됩니다. 이때는 충전 제어 젬에 퀄리티가 없어야 합니다.": "Megalomaniac bắt buộc có Price of Freedom. Nếu có thêm Stormbreaker thì đừng anoint Stormbreaker lên dây chuyền nữa, vì chỉ có tác dụng một lần. Hãy anoint Combat Prowess lên dây chuyền. Khi đó gem Charge Regulation không được có quality.",
- "과대망상 + 폭풍파괴자": "Megalomaniac + Stormbreaker"
+ "과대망상 + 폭풍파괴자": "Megalomaniac + Stormbreaker",
+ "우물의 심장: 스킬 속도 7% 이상": "Heart of the Well: Skill Speed từ 7% trở lên",
+ "우물의 심장: 추가 번개, 화염, 냉기 피해 11% 이상이나 추가 카오스 피해 10% 이상 중 하나": "Heart of the Well: một trong các dòng thêm Lightning, Fire, Cold Damage từ 11% hoặc thêm Chaos Damage từ 10%"
 }
