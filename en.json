@@ -907,7 +907,6 @@
  "경악의 에센스": "Essence of Horror",
  "산산조각의": "Shattering",
  "살상 본능": "Killer Instinct",
- "보수적인 시전": "Conservative Casting",
  "선회 공격": "Whirling Assault",
  "갈마드는 전류": "Alternating Current",
  "족쇄 풀린 힘": "Unbound Forces",
@@ -1079,7 +1078,6 @@
  "용암 충격 거리": "Molten Crash distance",
  "이동할 때가 아니면 가까이": "Keep it short unless you are travelling",
  "너무 멀리 쓰면 스킬 속도가 느려지고, 회피 추가 효과와 우레걸음의 추가 여진이 나오지 않습니다.": "If you use it too far away, your Skill Speed drops, and you lose the extra Evasion and the extra Aftershocks from Thunderstep.",
- "저자본과 고자본 공통입니다. POB에서는 지금 선택된 '85lv' 트리를 보세요. 나머지 트리는 예전 것입니다.": "Shared by Low Budget and High Budget. In the POB, look at the '85lv' tree, which is the one selected. The other trees are old.",
  "회피 20%, 민첩 8% 증가. 회피의 5%만큼 튕겨내기도 얻습니다.": "20% increased Evasion Rating, 8% increased Dexterity. You also gain Deflection equal to 5% of Evasion.",
  "동결 축적 30% 증가. 앞의 작은 노드 셋까지 합쳐 75%입니다. 적이 얼면 피해가 거의 2배가 됩니다.": "30% increased Freeze Buildup. 75% together with the three small passives before it. You deal almost twice the damage to Frozen enemies.",
  "점화시킨 뒤 4초 동안 원소 피해 30% 증가. 두 무기 모두 받도록 공통 자리로 옮겼습니다.": "30% increased Elemental Damage for 4 seconds after you Ignite. Moved to the shared passives so that both weapons get it.",
@@ -1394,5 +1392,6 @@
  "마나 흡수와 과대망상은 상황에 맞게 하나만 챙기면 됩니다": "Pick Mana Leech or Megalomaniac to fit what you play",
  "대탐험을 주로 하면 마나 착취 속성이 많이 나와서 과대망상을 추천합니다. 그렇지 않으면 마나 흡수를 추천합니다.": "If you mostly run Grand Expeditions, Megalomaniac is recommended, because monsters that siphon Mana show up a lot there. Otherwise Mana Leech is recommended.",
  "대탐험 위주": "Grand Expedition",
- "그 외": "Otherwise"
+ "그 외": "Otherwise",
+ "저자본과 고자본 공통입니다. 아래 트리는 98레벨 기준입니다. POB에서는 지금 선택된 '85lv' 트리를 보세요. 나머지 트리는 예전 것입니다.": "The tree below is for level 98. Shared by Low Budget and High Budget. In the POB, look at the '85lv' tree, which is the one selected. The other trees are old."
 }

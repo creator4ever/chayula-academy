@@ -907,7 +907,6 @@
  "경악의 에센스": "Essence of Horror",
  "산산조각의": "Shattering",
  "살상 본능": "Killer Instinct",
- "보수적인 시전": "Conservative Casting",
  "선회 공격": "Whirling Assault",
  "갈마드는 전류": "Alternating Current",
  "족쇄 풀린 힘": "Unbound Forces",
@@ -1079,7 +1078,6 @@
  "용암 충격 거리": "Khoảng cách Molten Crash",
  "이동할 때가 아니면 가까이": "Dùng gần, trừ khi đang di chuyển",
  "너무 멀리 쓰면 스킬 속도가 느려지고, 회피 추가 효과와 우레걸음의 추가 여진이 나오지 않습니다.": "Nếu dùng quá xa, Skill Speed chậm lại, và bạn mất phần Evasion thêm cùng Aftershock thêm từ Thunderstep.",
- "저자본과 고자본 공통입니다. POB에서는 지금 선택된 '85lv' 트리를 보세요. 나머지 트리는 예전 것입니다.": "Dùng chung cho cả ngân sách thấp và cao. Trong POB, hãy xem cây '85lv' đang được chọn. Các cây khác là bản cũ.",
  "회피 20%, 민첩 8% 증가. 회피의 5%만큼 튕겨내기도 얻습니다.": "20% increased Evasion Rating, 8% increased Dexterity. Bạn còn nhận Deflection bằng 5% Evasion.",
  "동결 축적 30% 증가. 앞의 작은 노드 셋까지 합쳐 75%입니다. 적이 얼면 피해가 거의 2배가 됩니다.": "30% increased Freeze Buildup. Tính cả ba passive nhỏ phía trước là 75%. Quái bị Freeze ăn gần gấp đôi sát thương.",
  "점화시킨 뒤 4초 동안 원소 피해 30% 증가. 두 무기 모두 받도록 공통 자리로 옮겼습니다.": "30% increased Elemental Damage trong 4 giây sau khi gây Ignite. Đã chuyển sang phần dùng chung để cả hai vũ khí đều có.",
@@ -1394,5 +1392,6 @@
  "마나 흡수와 과대망상은 상황에 맞게 하나만 챙기면 됩니다": "Mana Leech và Megalomaniac chỉ cần chọn một theo tình huống",
  "대탐험을 주로 하면 마나 착취 속성이 많이 나와서 과대망상을 추천합니다. 그렇지 않으면 마나 흡수를 추천합니다.": "Nếu chủ yếu chạy Grand Expedition thì hay gặp dòng Siphons Mana, nên khuyên dùng Megalomaniac. Nếu không thì khuyên dùng Mana Leech.",
  "대탐험 위주": "Chủ yếu Grand Expedition",
- "그 외": "Còn lại"
+ "그 외": "Còn lại",
+ "저자본과 고자본 공통입니다. 아래 트리는 98레벨 기준입니다. POB에서는 지금 선택된 '85lv' 트리를 보세요. 나머지 트리는 예전 것입니다.": "Cây bên dưới tính theo level 98. Dùng chung cho cả ngân sách thấp và cao. Trong POB, hãy xem cây '85lv' đang được chọn. Các cây khác là bản cũ."
 }
