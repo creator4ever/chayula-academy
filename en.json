@@ -879,5 +879,10 @@
 "에너지 보호막 최대치 (수치 또는 %)": "Maximum Energy Shield (flat or %)",
 "소켓 제한 없음 (타락 주의)": "Any number of sockets (beware corrupted)",
 "소켓 제한 없이 찾으면 매물이 더 많습니다. 대신 타락한 투구는 소켓을 더 뚫을 수 없으니, 소켓이 2개보다 적으면 타락하지 않은 것만 사세요. 모자란 소켓은 숙련공의 오브로 뚫습니다.": "Searching without a socket limit shows more listings. But a corrupted helmet can't get any more sockets, so if it has fewer than 2, only buy an uncorrupted one. Add the missing sockets with an Artificer's Orb.",
-"유산 효과 40% 이상": "40% or higher increased effect of Legacies"
+"유산 효과 40% 이상": "40% or higher increased effect of Legacies",
+"급습으로 징표를 찍고, 얼면 저항이 사라져 크게 들어갑니다. 스펙이 오르면 급습을 쓸시간이 없습니다. 이동할 때 간간히 급습을 적에게 써주세요.": "Pounce applies the Mark, and once they are Frozen their Resistances are ignored and you hit hard. As your gear improves, there is no time to use Pounce. Use Pounce on enemies now and then while moving.",
+"미리 대재난, 보스 스폰 위치에서 서리의 파도": "Walking Calamity in advance, then Wave of Frost where the boss spawns",
+"스폰 되면 급습": "Pounce once it spawns",
+"위험!· 대탐험에서 흡수 불가룬": "Danger! · No-Leech runes in Expedition",
+"룬 고를 시 유의해주세요": "Be careful when choosing runes"
 }

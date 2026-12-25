@@ -879,5 +879,10 @@
 "에너지 보호막 최대치 (수치 또는 %)": "Maximum Energy Shield (số cố định hoặc %)",
 "소켓 제한 없음 (타락 주의)": "Không giới hạn số socket (cẩn thận đồ corrupted)",
 "소켓 제한 없이 찾으면 매물이 더 많습니다. 대신 타락한 투구는 소켓을 더 뚫을 수 없으니, 소켓이 2개보다 적으면 타락하지 않은 것만 사세요. 모자란 소켓은 숙련공의 오브로 뚫습니다.": "Tìm không giới hạn số socket sẽ có nhiều món hơn. Nhưng mũ corrupted thì không thêm socket được nữa, nên nếu có ít hơn 2 socket thì chỉ mua món uncorrupted. Socket còn thiếu thì thêm bằng Artificer's Orb.",
-"유산 효과 40% 이상": "40% or higher increased effect của các Legacy"
+"유산 효과 40% 이상": "40% or higher increased effect của các Legacy",
+"급습으로 징표를 찍고, 얼면 저항이 사라져 크게 들어갑니다. 스펙이 오르면 급습을 쓸시간이 없습니다. 이동할 때 간간히 급습을 적에게 써주세요.": "Pounce gắn Mark, và khi quái đã bị Freeze thì Resistance của nó bị bỏ qua nên bạn đánh rất đau. Khi trang bị mạnh lên, bạn không còn thời gian dùng Pounce. Khi di chuyển, thỉnh thoảng hãy dùng Pounce lên kẻ địch.",
+"미리 대재난, 보스 스폰 위치에서 서리의 파도": "Dùng Walking Calamity trước, rồi Wave of Frost ở chỗ boss xuất hiện",
+"스폰 되면 급습": "Boss xuất hiện thì dùng Pounce",
+"위험!· 대탐험에서 흡수 불가룬": "Nguy hiểm! · Rune không Leech trong Expedition",
+"룬 고를 시 유의해주세요": "Hãy cẩn thận khi chọn rune"
 }
