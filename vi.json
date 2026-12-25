@@ -124,7 +124,7 @@
  "격노 III": "Rage III",
  "빠른 공격 II": "Rapid Attacks II",
  "최소 공격 시간이 없어 공격 속도를 올릴수록 매핑이 빨라집니다.": "Không có thời gian tấn công tối thiểu, nên càng tăng Attack Speed đi map càng nhanh.",
- "18 / 퀄 20": "18 / Q20",
+ "18 / 퀄 20": "18 / quality 20",
  "보스 · 희귀 · 안 죽는 적": "Boss · quái Rare · quái lâu chết",
  "동결": "Freeze",
  "장화를 빠르게 터뜨리면서 적을 얼립니다.": "Kích hoạt giày thật nhanh trong lúc Freeze quái.",
@@ -1260,5 +1260,9 @@
  "저자본의 전투 기량은 폭풍파괴자로 바뀝니다. 그다음에는 충전 제어 젬에 퀄리티를 올려도 됩니다.": "Stormbreaker sẽ thay Combat Prowess của ngân sách thấp. Sau đó có thể nâng quality của Charge Regulation.",
  "저자본은 전투 기량을 할당합니다. 이때 충전 제어 젬에 퀄리티가 없어야 합니다. 충전 제어는 10초마다 격분 충전을 하나 소모하는데, 퀄리티가 붙으면 이 간격이 길어져 전투 기량이 더 오래 끊깁니다. 고자본에서는 폭풍파괴자로 바꿔 피해를 올립니다.": "Ngân sách thấp thì anoint Combat Prowess. Khi đó gem Charge Regulation phải không có quality. Charge Regulation tiêu hao một Frenzy Charge mỗi 10 giây, có quality thì khoảng cách này dài hơn nên Combat Prowess bị ngắt lâu hơn. Ngân sách cao thì đổi sang Stormbreaker để tăng sát thương.",
  "저자본은 목걸이의 전투 기량 때문에 퀄리티를 올리지 않습니다. 고자본은 퀄리티 20으로 올리고, 정신력이 10 이상 남으면 명상 I을 넣어 마나 재생을 더 챙깁니다.": "Ngân sách thấp thì không nâng quality vì dây chuyền dùng Combat Prowess. Ngân sách cao thì nâng quality lên 20, và nếu còn dư từ 10 Spirit, gắn Clarity I để hồi thêm Mana.",
- "격분 충전을 소모하면 8초 동안 스킬 속도가 12% 오릅니다. 충전 제어 젬에 퀄리티가 없어야 합니다.": "Khi tiêu hao Frenzy Charge, Skill Speed tăng 12% trong 8 giây. Gem Charge Regulation phải không có quality."
+ "격분 충전을 소모하면 8초 동안 스킬 속도가 12% 오릅니다. 충전 제어 젬에 퀄리티가 없어야 합니다.": "Khi tiêu hao Frenzy Charge, Skill Speed tăng 12% trong 8 giây. Gem Charge Regulation phải không có quality.",
+ "분화구가 균열을 만들어 의식 같은 곳을 더 잘 정리합니다. 균열이 겹치면 보스 피해도 큽니다. 꼭 20레벨이 아니어도 됩니다. 저자본은 18레벨로 맞추세요.": "Crater tạo vết nứt giúp dọn những chỗ như Ritual tốt hơn hẳn. Khi vết nứt chồng lên nhau, sát thương boss cũng lớn. Không nhất thiết phải cấp 20. Ngân sách thấp thì dùng cấp 18.",
+ "꼭 20레벨이 아니어도 됩니다. 저자본은 18레벨로 맞추세요. 고자본은 빠른 공격 II 자리에 리그월드의 흉포함. 무기 세트 I에서 쓰면 공격 속도 30%, 대신 이 스킬 피해 15% 감폭입니다.": "Không nhất thiết phải cấp 20. Ngân sách thấp thì dùng cấp 18. Ở ngân sách cao, Rigwald's Ferocity thay cho Rapid Attacks II. Ở Weapon Set I nó cho 30% Attack Speed, đổi lại skill này giảm 15% sát thương (less).",
+ "20레벨(저자본 18레벨), 분화구": "Cấp 20 (ngân sách thấp: cấp 18), Crater",
+ "20레벨(저자본 18레벨)": "Cấp 20 (ngân sách thấp: cấp 18)"
 }
