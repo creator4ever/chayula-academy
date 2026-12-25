@@ -1388,5 +1388,9 @@
  "반지에 원하는 옵션": "Nhẫn dòng tùy ý",
  "반지에 마나 흡수": "Mana Leech trên nhẫn",
  "과대망상은 선택": "Megalomaniac tùy chọn",
- "둘 중 하나로 마나를 감당하면 다른 쪽 자리가 자유로워집니다.": "Một thứ đã lo được Mana thì chỗ còn lại được tự do."
+ "둘 중 하나로 마나를 감당하면 다른 쪽 자리가 자유로워집니다.": "Một thứ đã lo được Mana thì chỗ còn lại được tự do.",
+ "97레벨: 선회 공격 1포인트를 빼고 찍습니다.": "Level 97: bỏ 1 điểm Whirling Assault để lấy.",
+ "97레벨 미만: 육척봉 속도와 선회 공격 대신 찍습니다.": "Dưới level 97: lấy thay cho Quarterstaff Speed và Whirling Assault.",
+ "98레벨 이상: 아무것도 빼지 않고 찍습니다.": "Level 98 trở lên: lấy luôn, không cần bỏ gì.",
+ "마나 재생 속도 증가가 플라스크 회복량에도 적용됩니다. 97레벨은 선회 공격 1포인트를 빼고 찍고, 98레벨부터는 그냥 찍습니다. 97레벨이 안 되면 육척봉 속도와 선회 공격 대신 찍습니다.": "Mana Regeneration Rate tăng thêm cũng áp dụng cho lượng hồi của flask. Ở level 97, bỏ 1 điểm Whirling Assault để lấy. Từ level 98 thì lấy luôn. Dưới level 97 thì lấy thay cho Quarterstaff Speed và Whirling Assault."
 }

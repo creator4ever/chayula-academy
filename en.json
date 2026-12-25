@@ -1388,5 +1388,9 @@
  "반지에 원하는 옵션": "Any ring modifier",
  "반지에 마나 흡수": "Mana Leech on ring",
  "과대망상은 선택": "Megalomaniac optional",
- "둘 중 하나로 마나를 감당하면 다른 쪽 자리가 자유로워집니다.": "Once one of them covers your Mana, the other slot is free."
+ "둘 중 하나로 마나를 감당하면 다른 쪽 자리가 자유로워집니다.": "Once one of them covers your Mana, the other slot is free.",
+ "97레벨: 선회 공격 1포인트를 빼고 찍습니다.": "Level 97: drop Whirling Assault (1 point) to take it.",
+ "97레벨 미만: 육척봉 속도와 선회 공격 대신 찍습니다.": "Below level 97: take it instead of Quarterstaff Speed and Whirling Assault.",
+ "98레벨 이상: 아무것도 빼지 않고 찍습니다.": "Level 98 and up: take it without dropping anything.",
+ "마나 재생 속도 증가가 플라스크 회복량에도 적용됩니다. 97레벨은 선회 공격 1포인트를 빼고 찍고, 98레벨부터는 그냥 찍습니다. 97레벨이 안 되면 육척봉 속도와 선회 공격 대신 찍습니다.": "Increased Mana Regeneration Rate also applies to flask recovery. At level 97, drop Whirling Assault (1 point) to take it. From level 98 just take it. Below level 97, take it instead of Quarterstaff Speed and Whirling Assault."
 }
