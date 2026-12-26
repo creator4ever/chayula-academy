@@ -999,7 +999,6 @@
  "조각된 참을성 장착": "Carved Tenacity socketed",
  "조각된 참을성을 꼭 박습니다. 달리는 동안 감속의 영향을 받지 않는데, 굳건한 부적의 민첩함이 유지되는 동안에도 적용됩니다. 저항 룬이 빠지는 만큼 투구와 갑옷에서 저항을 채우세요.": "Carved Tenacity is a must. Your speed is unaffected by Slows while Sprinting, and that also counts while you have the buff from Surefooted Sigil. Since the Resistance rune is gone, make up the Resistances on your helmet and body armour.",
  "영상에서 쓰는 우레걸음": "The Thunderstep used in the video",
- "거래소에서는 스킬이 5홈인지 볼 수 없습니다. 노 타락 특출 2소켓을 사거나, 5홈을 만든 뒤 직접 타락하세요.": "The trade site cannot show whether the skill has 5 Support Gem Sockets. Buy an uncorrupted exceptional one with 2 sockets, or make the 5 Support Gem Sockets first and corrupt it yourself.",
  "조각된 참을성(달리는 동안 감속의 영향을 받지 않음), 타카티의 영혼 핵(카오스 저항 13%)을 박습니다.": "Socket Carved Tenacity (unaffected by Slows while Sprinting) and Soul Core of Tacati (13% Chaos Resistance).",
  "이번 시즌은 점화, 출혈, 중독이 아픕니다. 저자본에서는 사냥꾼의 부적으로 호신부 슬롯을 늘려 중독 면역 호신부를 넣고, 고자본에서는 폭풍파괴자로 바꿔 피해를 올립니다.": "Ignite, Bleeding and Poison hurt this season. On Low Budget, use Hunter's Talisman for an extra Charm Slot and fit a Charm with Poison immunity. On High Budget, switch to Stormbreaker for more damage.",
  "적에게 걸린 원소 상태 이상 유형 하나당 피해 20% 증가": "20% increased Damage for each type of Elemental Ailment on Enemy",
@@ -1390,5 +1389,13 @@
  "대탐험 위주": "Grand Expedition",
  "그 외": "Otherwise",
  "저자본과 고자본 공통입니다. 아래 트리는 98레벨 기준입니다. POB에서는 지금 선택된 '85lv' 트리를 보세요. 나머지 트리는 예전 것입니다.": "The tree below is for level 98. Shared by Low Budget and High Budget. In the POB, look at the '85lv' tree, which is the one selected. The other trees are old.",
- "마나 재생 속도 증가가 플라스크 회복량에도 적용됩니다.": "Increased Mana Regeneration Rate also applies to flask recovery."
+ "마나 재생 속도 증가가 플라스크 회복량에도 적용됩니다.": "Increased Mana Regeneration Rate also applies to flask recovery.",
+ "우레걸음은 룬벼림을 합니다. 베리시움 700개와 보라나의 낫 문양 1개가 들고, 룬 수호가 붙습니다.": "Runeforge Thunderstep. It takes 700 Verisium and 1 Vorana's Crest of the Scythe, and adds Runic Ward.",
+ "고자본 우레걸음은 마지막에 타락해서 2소켓을 노립니다. 먼저 숙련공의 오브로 1소켓을 뚫고, 5홈, 20레벨, 룬벼림을 모두 끝낸 다음 바알 오브를 바릅니다.": "For the High Budget Thunderstep, corrupt it at the very end and hope for a 2nd socket. First add 1 socket with an Artificer's Orb, finish the 5 Support Gem Sockets, Level 20 and Runeforging, then use a Vaal Orb.",
+ "우레걸음에 소켓이 없을 때": "If Thunderstep has no socket",
+ "아이템에 소켓을 하나 뚫습니다": "Adds one socket to an item",
+ "고자본, 장비마다 1개": "High Budget, 1 per item",
+ "타락시킵니다. 소켓이 하나 늘어날 수 있습니다": "Corrupts the item. It may gain one more socket",
+ "바알 오브": "Vaal Orb",
+ "거래소에서는 스킬이 5홈인지 볼 수 없습니다. 노 타락 특출 2소켓을 사거나, 5홈, 20레벨, 룬벼림을 모두 끝낸 뒤 마지막에 타락해서 2소켓을 노리세요.": "The trade site cannot show whether the skill has 5 Support Gem Sockets. Buy an uncorrupted exceptional one with 2 sockets, or finish the 5 Support Gem Sockets, Level 20 and Runeforging, then corrupt it at the very end and hope for a 2nd socket."
 }

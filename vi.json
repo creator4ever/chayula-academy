@@ -999,7 +999,6 @@
  "조각된 참을성 장착": "Gắn Carved Tenacity",
  "조각된 참을성을 꼭 박습니다. 달리는 동안 감속의 영향을 받지 않는데, 굳건한 부적의 민첩함이 유지되는 동안에도 적용됩니다. 저항 룬이 빠지는 만큼 투구와 갑옷에서 저항을 채우세요.": "Bắt buộc gắn Carved Tenacity. Khi Sprint, tốc độ không bị ảnh hưởng bởi Slow, và cũng có tác dụng khi còn buff của Surefooted Sigil. Vì mất chỗ cho rune Resistance, hãy bù Resistance ở mũ và áo giáp.",
  "영상에서 쓰는 우레걸음": "Thunderstep dùng trong video",
- "거래소에서는 스킬이 5홈인지 볼 수 없습니다. 노 타락 특출 2소켓을 사거나, 5홈을 만든 뒤 직접 타락하세요.": "Trang trade không cho thấy skill có đủ 5 Support Gem Socket hay không. Hãy mua đôi exceptional 2 sockets uncorrupted, hoặc làm đủ 5 Support Gem Socket rồi tự corrupt.",
  "조각된 참을성(달리는 동안 감속의 영향을 받지 않음), 타카티의 영혼 핵(카오스 저항 13%)을 박습니다.": "Gắn Carved Tenacity (không bị Slow khi Sprint) và Soul Core of Tacati (13% Chaos Resistance).",
  "이번 시즌은 점화, 출혈, 중독이 아픕니다. 저자본에서는 사냥꾼의 부적으로 호신부 슬롯을 늘려 중독 면역 호신부를 넣고, 고자본에서는 폭풍파괴자로 바꿔 피해를 올립니다.": "Mùa này Ignite, Bleeding và Poison rất đau. Ngân sách thấp thì dùng Hunter's Talisman để có thêm Charm Slot và gắn Charm miễn nhiễm Poison. Ngân sách cao thì đổi sang Stormbreaker để tăng sát thương.",
  "적에게 걸린 원소 상태 이상 유형 하나당 피해 20% 증가": "20% increased Damage for each type of Elemental Ailment on Enemy",
@@ -1390,5 +1389,13 @@
  "대탐험 위주": "Chủ yếu Grand Expedition",
  "그 외": "Còn lại",
  "저자본과 고자본 공통입니다. 아래 트리는 98레벨 기준입니다. POB에서는 지금 선택된 '85lv' 트리를 보세요. 나머지 트리는 예전 것입니다.": "Cây bên dưới tính theo level 98. Dùng chung cho cả ngân sách thấp và cao. Trong POB, hãy xem cây '85lv' đang được chọn. Các cây khác là bản cũ.",
- "마나 재생 속도 증가가 플라스크 회복량에도 적용됩니다.": "Mana Regeneration Rate tăng thêm cũng áp dụng cho lượng hồi của flask."
+ "마나 재생 속도 증가가 플라스크 회복량에도 적용됩니다.": "Mana Regeneration Rate tăng thêm cũng áp dụng cho lượng hồi của flask.",
+ "우레걸음은 룬벼림을 합니다. 베리시움 700개와 보라나의 낫 문양 1개가 들고, 룬 수호가 붙습니다.": "Runeforge Thunderstep. Tốn 700 Verisium và 1 Vorana's Crest of the Scythe, thêm Runic Ward.",
+ "고자본 우레걸음은 마지막에 타락해서 2소켓을 노립니다. 먼저 숙련공의 오브로 1소켓을 뚫고, 5홈, 20레벨, 룬벼림을 모두 끝낸 다음 바알 오브를 바릅니다.": "Thunderstep ngân sách cao thì corrupt ở bước cuối cùng để thử lên 2 sockets. Trước hết dùng Artificer's Orb để có 1 socket, làm xong 5 Support Gem Socket, level 20 và Runeforge, rồi mới dùng Vaal Orb.",
+ "우레걸음에 소켓이 없을 때": "Khi Thunderstep chưa có socket",
+ "아이템에 소켓을 하나 뚫습니다": "Thêm một socket cho trang bị",
+ "고자본, 장비마다 1개": "Ngân sách cao, 1 cho mỗi món",
+ "타락시킵니다. 소켓이 하나 늘어날 수 있습니다": "Corrupt trang bị. Có thể được thêm một socket",
+ "바알 오브": "Vaal Orb",
+ "거래소에서는 스킬이 5홈인지 볼 수 없습니다. 노 타락 특출 2소켓을 사거나, 5홈, 20레벨, 룬벼림을 모두 끝낸 뒤 마지막에 타락해서 2소켓을 노리세요.": "Trang trade không cho thấy skill có đủ 5 Support Gem Socket hay không. Hãy mua đôi exceptional 2 sockets uncorrupted, hoặc làm xong 5 Support Gem Socket, level 20 và Runeforge rồi corrupt ở bước cuối cùng để thử lên 2 sockets."
 }
