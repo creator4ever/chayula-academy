@@ -171,12 +171,13 @@ const ic=n=>n?`<img src="${e(A.src(`img/i/${n}.webp`))}" alt="">`:'';
 const lk=(n,c='')=>{const x=D.ref[n];return x?`<a class="lk ${c}" href="https://poe2db.tw/us/${e(x[1])}" target="_blank" rel="noopener" title="${e(n)}: xem trên PoE2DB">${ic(x[0])}<span>${e(n)}</span></a>`:`<span class="lk ${c}"><span>${e(n)}</span></span>`};
 const chgd=d=>`Đổi ${md(d)}`,tag=d=>d?`<a class="chg" href="#changes">${chgd(d)}</a>`:'';
 // 거래소 주소. gear 의 trade 를 거래소 검색 조건으로 바꿔 주소에 넣는다. 거래소마다 아이템 이름은 그 언어로 적어야 하고, 옵션 번호는 같다.
-// name 고유 아이템, type 베이스, cat 종류, r 등급, il 최소 아이템 레벨, f 최소 수치, no 빼는 상태, s Dòng bắt buộc, n Có thì tốt(꺼진 채로 들어간다), x 있으면 빼는 옵션(제외 묶음). s, n, x 의 번호에 점이 있으면 그대로 쓴다.
-// s 와 n 은 [옵션 번호, 최소 수치]. 모두 능력치 필터 한 묶음에 한 줄씩 들어간다. 번호만 적으면 일반 옵션(explicit)이다. 분열, 훼손 옵션과 '숫자' 묶음은 쓰지 않는다(디렉터 결정).
+// name 고유 아이템, type 베이스, cat 종류, r 등급, il 최소 아이템 레벨, rl 최소 요구 레벨, f 최소 수치, no 빼는 상태, s Dòng bắt buộc, n Có thì tốt(꺼진 채로 들어간다), x 있으면 빼는 옵션(제외 묶음). s, n, x 의 번호에 점이 있으면 그대로 쓴다.
+// s 와 n 은 [옵션 번호, 최소 수치]. 모두 능력치 필터 한 묶음에 한 줄씩 들어간다. 번호만 적으면 일반 옵션(explicit)이다. 분열, 훼손 옵션과 '숫자' 묶음은 디렉터가 말한 곳에만 쓴다(분열은 공속 장갑 제작 베이스).
 const LC='vi',SHOP={ko:'https://poe.kakaogames.com',en:'https://www.pathofexile.com',zh:'https://pathofexile.tw',ja:'https://jp.pathofexile.com',th:'https://th.pathofexile.com',vi:'https://www.pathofexile.com'};
 const trade=t=>{const c=A.clean,st=off=>([id,min])=>({id:/\./.test(id)?id:'explicit.stat_'+id,...(min!=null?{value:{min}}:{}),...(off?{disabled:true}:{})}),box=o=>({filters:Object.fromEntries(o)}),F={};
  if(t.cat||t.r||t.il)F.type_filters=box([['category',t.cat],['rarity',t.r],['ilvl',t.il]].filter(o=>o[1]).map(([k,v])=>[k,k=='ilvl'?{min:v}:{option:v}]));
  if(t.f)F.equipment_filters=box(Object.entries(t.f).map(([k,min])=>[k,{min}]));
+ if(t.rl)F.req_filters=box([['lvl',{min:t.rl}]]);
  if(t.no)F.misc_filters=box(t.no.map(k=>[k,{option:'false'}]));
  const q={query:{status:{option:'securable'},...(t.name?{name:c(t.name)}:{}),...(t.type?{type:c(t.type)}:{}),stats:[...(t.w?[{type:'weight',value:{min:t.w.min},filters:[...t.w.s.map(id=>[id]).map(st()),...(t.w.n||[]).map(id=>[id]).map(st(1))].map(o=>({...o,value:{weight:1}}))}]:[]),{type:'and',filters:[...(t.s||[]).map(st()),...(t.n||[]).map(st(1))]},...(t.o?[{type:'count',value:{min:t.o.min},filters:t.o.s.map(st())}]:[]),...(t.x?[{type:'not',filters:t.x.map(st())}]:[])],filters:F},sort:{price:'asc'}};
  return `${SHOP[LC]}/trade2/search/poe2/${encodeURIComponent(D.meta.league)}?q=${encodeURIComponent(JSON.stringify(q))}`};
