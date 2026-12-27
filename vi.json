@@ -1702,5 +1702,7 @@
  "반경 내 주요 패시브 스킬이 근접 명중 시 격노 # 획득도 부여 (CRAFTED, 앞의 것과 둘 중 하나만)": "Notable Passive Skills in Radius also grant Gain # Rage on Melee Hit (CRAFTED, chỉ bật một trong hai)",
  "냉기 저항 60% 이상": "Cold Resistance 60% trở lên",
  "전체": "Tất cả",
- "생명력 재생 속도 감폭 25% 이하": "\"less Life Regeneration Rate\" 25% trở xuống"
+ "생명력 재생 속도 감폭 25% 이하": "\"less Life Regeneration Rate\" 25% trở xuống",
+ "함양된 바알 고유가 아닌 것": "Không phải Cultivated Vaal Unique",
+ "퀄리티 20% 이상": "Quality 20% trở lên"
 }
