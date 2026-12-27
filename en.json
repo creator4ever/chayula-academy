@@ -1446,7 +1446,6 @@
  "오래된 루비로 주변 패시브의 효과를 키웁니다.": "The Time-Lost Ruby strengthens the passives around it.",
  "오래된 루비 위치: 패시브 트리 위쪽, 원이 그려진 주얼 홈입니다.": "Where the Time-Lost Ruby goes: the circled jewel socket near the top of the passive tree.",
  "최신 · v3 세팅": "Latest · v3 setup",
- "왕의 광분 우레걸음 차율라 최종 가이드 (v3)": "Fury of the King Thunderstep Chayula final guide (v3)",
  "v3: 최종본, 매핑 속도와 범위": "v3: final version, mapping speed and area",
  "v3 세팅": "v3 setup",
  "철퇴와 육척봉 차이": "Mace vs. Quarterstaff",
@@ -1694,5 +1693,6 @@
  "생명력 재생 속도 #% 증폭": "#% more Life Regeneration Rate",
  "근접 명중 시 격노 # 획득": "Gain # Rage on Melee Hit",
  "반경 내 주요 패시브 스킬이 근접 명중 시 격노 # 획득도 부여": "Notable Passive Skills in Radius also grant Gain # Rage on Melee Hit",
- "정신력 160을 무기마다 나눠 씁니다. 무기 1은 삼위일체, 무기 2는 전쟁 깃발, 얼음의 전령, 충전 제어를 켜고 나머지는 공통입니다. 스킬 창에서 스킬마다 I, II를 지정하세요": "Split your 160 Spirit between the two weapons. Weapon 1 runs Trinity. Weapon 2 runs War Banner, Herald of Ice and Charge Regulation. The rest are shared. Set I or II for each skill in the skill panel"
+ "정신력 160을 무기마다 나눠 씁니다. 무기 1은 삼위일체, 무기 2는 전쟁 깃발, 얼음의 전령, 충전 제어를 켜고 나머지는 공통입니다. 스킬 창에서 스킬마다 I, II를 지정하세요": "Split your 160 Spirit between the two weapons. Weapon 1 runs Trinity. Weapon 2 runs War Banner, Herald of Ice and Charge Regulation. The rest are shared. Set I or II for each skill in the skill panel",
+ "왕의 광분 우레걸음 최종본": "Chayula Fury of the King & Thunder Step Final Guide"
 }

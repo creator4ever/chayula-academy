@@ -1446,7 +1446,6 @@
  "오래된 루비로 주변 패시브의 효과를 키웁니다.": "Time-Lost Ruby tăng hiệu quả các passive xung quanh.",
  "오래된 루비 위치: 패시브 트리 위쪽, 원이 그려진 주얼 홈입니다.": "Vị trí Time-Lost Ruby: jewel socket có vòng tròn ở phía trên cây passive.",
  "최신 · v3 세팅": "Mới nhất · Setup v3",
- "왕의 광분 우레걸음 차율라 최종 가이드 (v3)": "Hướng dẫn cuối cùng Fury of the King Thunderstep Chayula (v3)",
  "v3: 최종본, 매핑 속도와 범위": "v3: bản cuối, tốc độ đi map và phạm vi",
  "v3 세팅": "Setup v3",
  "철퇴와 육척봉 차이": "Mace và Quarterstaff khác gì nhau",
@@ -1694,5 +1693,6 @@
  "생명력 재생 속도 #% 증폭": "#% more Life Regeneration Rate",
  "근접 명중 시 격노 # 획득": "Gain # Rage on Melee Hit",
  "반경 내 주요 패시브 스킬이 근접 명중 시 격노 # 획득도 부여": "Notable Passive Skills in Radius also grant Gain # Rage on Melee Hit",
- "정신력 160을 무기마다 나눠 씁니다. 무기 1은 삼위일체, 무기 2는 전쟁 깃발, 얼음의 전령, 충전 제어를 켜고 나머지는 공통입니다. 스킬 창에서 스킬마다 I, II를 지정하세요": "Chia 160 Spirit theo từng vũ khí. Vũ khí 1 bật Trinity. Vũ khí 2 bật War Banner, Herald of Ice và Charge Regulation. Còn lại dùng chung. Đặt I hoặc II cho từng skill trong bảng skill"
+ "정신력 160을 무기마다 나눠 씁니다. 무기 1은 삼위일체, 무기 2는 전쟁 깃발, 얼음의 전령, 충전 제어를 켜고 나머지는 공통입니다. 스킬 창에서 스킬마다 I, II를 지정하세요": "Chia 160 Spirit theo từng vũ khí. Vũ khí 1 bật Trinity. Vũ khí 2 bật War Banner, Herald of Ice và Charge Regulation. Còn lại dùng chung. Đặt I hoặc II cho từng skill trong bảng skill",
+ "왕의 광분 우레걸음 최종본": "Fury of the King Thunderstep bản cuối"
 }
