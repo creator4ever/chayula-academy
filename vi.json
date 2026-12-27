@@ -1704,5 +1704,13 @@
  "전체": "Tất cả",
  "생명력 재생 속도 감폭 25% 이하": "\"less Life Regeneration Rate\" 25% trở xuống",
  "함양된 바알 고유가 아닌 것": "Không phải Cultivated Vaal Unique",
- "퀄리티 20% 이상": "Quality 20% trở lên"
+ "퀄리티 20% 이상": "Quality 20% trở lên",
+ "테인 렐드의 봄의 룬": "Thane Leld's Rune of Spring",
+ "테인 머크의 여름의 룬": "Thane Myrk's Rune of Summer",
+ "지콰니의 진동 영혼 핵은 그대로 둡니다. 다른 한 칸은 삼위일체의 원소를 맞추기 쉽게 고릅니다. 번개를 더 맞춰야 하면 테인 렐드의 봄의 룬(감전된 적에게 번개 피해 1~60 추가), 화염을 더 맞춰야 하면 테인 머크의 여름의 룬(점화된 적 공격에 화염 피해 23~34 추가)을 박습니다.": "Giữ Jiquani's Soul Core of Quaking. Ổ còn lại dùng để cân các nguyên tố cho Trinity dễ hơn. Cần thêm Lightning thì gắn Thane Leld's Rune of Spring (Adds 1 to 60 Lightning Damage against Shocked Enemies), cần thêm Fire thì gắn Thane Myrk's Rune of Summer (Adds 23 to 34 Fire Damage to Attacks against Ignited Enemies).",
+ "영상에서 쓰는 육척봉. 근접 스킬 +6, 축성까지 끝난 것. 아첨꾼의 우상은 예전 세팅입니다": "Quarterstaff dùng trong video: +6 Melee Skills, đã sanctify. Idol of the Sycophant là của bộ cũ",
+ "테인 렐드의 봄의 룬, 테인 머크의 여름의 룬": "Thane Leld's Rune of Spring, Thane Myrk's Rune of Summer",
+ "육척봉 룬": "Rune Quarterstaff",
+ "아첨꾼의 우상은 원소 저항을 20% 깎아 저항 맞추기가 힘듭니다. 삼위일체에서 번개가 모자라면 봄의 룬, 화염이 모자라면 여름의 룬을 박습니다.": "Idol of the Sycophant giảm 20% Elemental Resistance nên khó đủ Resistance. Trinity thiếu Lightning thì gắn Rune of Spring, thiếu Fire thì gắn Rune of Summer.",
+ "육척봉은 지콰니의 진동 영혼 핵과 페룰의 사냥의 룬(비싸면 사카왈의 하늘의 룬), 장갑은 테인 그라넬의 숙련의 룬, 투구는 곰 우상 2개, 갑옷은 매 우상과 부족한 저항 룬, 장화는 조각된 참을성입니다. 고자본은 육척봉에 테인 렐드의 봄의 룬(번개가 모자랄 때)이나 테인 머크의 여름의 룬(화염이 모자랄 때), 장갑에 시리우스의 우상, 왕의 광분에 페누무스의 괴로움의 룬과 자모토의 영혼 핵을 더합니다.": "Quarterstaff: Jiquani's Soul Core of Quaking và Farrul's Rune of the Hunt (đắt quá thì Saqawal's Rune of the Sky). Găng tay: Thane Grannell's Rune of Mastery. Mũ: 2 Bear Idol. Áo giáp: Hawk Idol và rune cho Resistance còn thiếu. Giày: Carved Tenacity. Ngân sách cao thêm Thane Leld's Rune of Spring (khi thiếu Lightning) hoặc Thane Myrk's Rune of Summer (khi thiếu Fire) trên Quarterstaff, Idol of Sirrius trên găng tay, và Fenumus' Rune of Agony cùng Soul Core of Tzamoto trên Fury of the King."
 }

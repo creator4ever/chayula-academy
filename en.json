@@ -1704,5 +1704,13 @@
  "전체": "All",
  "생명력 재생 속도 감폭 25% 이하": "25% or less \"less Life Regeneration Rate\"",
  "함양된 바알 고유가 아닌 것": "Not a Cultivated Vaal Unique",
- "퀄리티 20% 이상": "Quality 20% or higher"
+ "퀄리티 20% 이상": "Quality 20% or higher",
+ "테인 렐드의 봄의 룬": "Thane Leld's Rune of Spring",
+ "테인 머크의 여름의 룬": "Thane Myrk's Rune of Summer",
+ "지콰니의 진동 영혼 핵은 그대로 둡니다. 다른 한 칸은 삼위일체의 원소를 맞추기 쉽게 고릅니다. 번개를 더 맞춰야 하면 테인 렐드의 봄의 룬(감전된 적에게 번개 피해 1~60 추가), 화염을 더 맞춰야 하면 테인 머크의 여름의 룬(점화된 적 공격에 화염 피해 23~34 추가)을 박습니다.": "Keep Jiquani's Soul Core of Quaking. Use the other socket to help balance the elements for Trinity. If you need more Lightning, socket Thane Leld's Rune of Spring (Adds 1 to 60 Lightning Damage against Shocked Enemies). If you need more Fire, socket Thane Myrk's Rune of Summer (Adds 23 to 34 Fire Damage to Attacks against Ignited Enemies).",
+ "영상에서 쓰는 육척봉. 근접 스킬 +6, 축성까지 끝난 것. 아첨꾼의 우상은 예전 세팅입니다": "The Quarterstaff used in the video: +6 Melee Skills, already sanctified. Idol of the Sycophant is from the old setup",
+ "테인 렐드의 봄의 룬, 테인 머크의 여름의 룬": "Thane Leld's Rune of Spring, Thane Myrk's Rune of Summer",
+ "육척봉 룬": "Quarterstaff rune",
+ "아첨꾼의 우상은 원소 저항을 20% 깎아 저항 맞추기가 힘듭니다. 삼위일체에서 번개가 모자라면 봄의 룬, 화염이 모자라면 여름의 룬을 박습니다.": "Idol of the Sycophant lowers Elemental Resistances by 20%, which makes them hard to cap. If Trinity is short on Lightning, socket the Rune of Spring. If it is short on Fire, socket the Rune of Summer.",
+ "육척봉은 지콰니의 진동 영혼 핵과 페룰의 사냥의 룬(비싸면 사카왈의 하늘의 룬), 장갑은 테인 그라넬의 숙련의 룬, 투구는 곰 우상 2개, 갑옷은 매 우상과 부족한 저항 룬, 장화는 조각된 참을성입니다. 고자본은 육척봉에 테인 렐드의 봄의 룬(번개가 모자랄 때)이나 테인 머크의 여름의 룬(화염이 모자랄 때), 장갑에 시리우스의 우상, 왕의 광분에 페누무스의 괴로움의 룬과 자모토의 영혼 핵을 더합니다.": "Quarterstaff: Jiquani's Soul Core of Quaking and Farrul's Rune of the Hunt (Saqawal's Rune of the Sky if that is too expensive). Gloves: Thane Grannell's Rune of Mastery. Helmet: 2 Bear Idols. Body armour: Hawk Idol and a rune for the Resistance you are missing. Boots: Carved Tenacity. High Budget adds Thane Leld's Rune of Spring (if short on Lightning) or Thane Myrk's Rune of Summer (if short on Fire) in the Quarterstaff, Idol of Sirrius in the gloves, and Fenumus' Rune of Agony and Soul Core of Tzamoto in Fury of the King."
 }
