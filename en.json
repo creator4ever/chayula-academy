@@ -1554,7 +1554,6 @@
  "드루이드의 기량과 격분 충전을 얻어 공격 속도가 더 오릅니다. 쓰려면 영광이 필요합니다. 영광은 격노가 가득 찬 상태에서 격노를 더 얻거나, 왕의 광분의 영광 재생으로 쌓입니다. 보스가 대사를 하거나 스폰이 늦으면 그동안 눌러 격노를 쌓아 두세요.": "Gives you Druidic Prowess and Frenzy Charges for even more Attack Speed. It needs Glory. Glory builds up when you gain more Rage while your Rage is already full, or from the Glory generation on Fury of the King. If the boss is talking or takes long to spawn, use it in the meantime and build up Rage.",
  "매핑 중에 영광이 차면 설치": "Place it while mapping whenever Glory is full",
  "공격 속도와 공격 피해 증폭을 얻습니다. 무기 2 전용이라 서리의 파도를 쓰는 중에는 설치되지 않습니다. 용암 충격을 쓸 때 꽂으세요.": "Gives you Attack Speed and more Attack Damage. It is weapon 2 only, so you cannot place it while using Wave of Frost. Place it while you are using Molten Crash.",
- "저자본과 고자본 공통입니다. 아래 트리는 영상 캐릭터의 97레벨 기준입니다. POB에서는 지금 선택된 '85lv' 트리를 보세요. 나머지 트리는 예전 것입니다.": "Shared by Low Budget and High Budget. The tree below is the level 97 character in the video. In the POB, look at the '85lv' tree, which is the one selected. The other trees are old.",
  "점화시킨 뒤 4초 동안 원소 피해 30% 증가.": "30% increased Elemental Damage for 4 seconds after you Ignite.",
  "냉각시킨 뒤 4초 동안 원소 피해 30% 증가.": "30% increased Elemental Damage for 4 seconds after you Chill.",
  "감전시킨 뒤 4초 동안 원소 피해 30% 증가.": "30% increased Elemental Damage for 4 seconds after you Shock.",
@@ -1695,5 +1694,6 @@
  "반경 내 주요 패시브 스킬이 근접 명중 시 격노 # 획득도 부여": "Notable Passive Skills in Radius also grant Gain # Rage on Melee Hit",
  "정신력 160을 무기마다 나눠 씁니다. 무기 1은 삼위일체, 무기 2는 전쟁 깃발, 얼음의 전령, 충전 제어를 켜고 나머지는 공통입니다. 스킬 창에서 스킬마다 I, II를 지정하세요": "Split your 160 Spirit between the two weapons. Weapon 1 runs Trinity. Weapon 2 runs War Banner, Herald of Ice and Charge Regulation. The rest are shared. Set I or II for each skill in the skill panel",
  "왕의 광분 우레걸음 최종본": "Chayula Fury of the King & Thunder Step Final Guide",
- "동결의 징표": "Freezing Mark"
+ "동결의 징표": "Freezing Mark",
+ "저자본과 고자본 공통입니다. 아래 트리는 영상 캐릭터(97레벨)에서 튕겨내기 노드 하나를 뺀 것입니다. POB에서는 지금 선택된 '85lv' 트리를 보세요. 나머지 트리는 예전 것입니다.": "Shared by Low Budget and High Budget. The tree below is the level 97 character in the video, minus one Deflection passive. In the POB, look at the '85lv' tree, which is the one selected. The other trees are old."
 }
