@@ -174,9 +174,9 @@ const lk=(n,c='')=>{const x=D.ref[n];return x?`<a class="lk ${c}" href="https://
 const chgd=d=>`Đổi ${md(d)}`,tag=d=>d?`<a class="chg" href="#changes">${chgd(d)}</a>`:'';
 // 거래소 주소. gear 의 trade 를 거래소 검색 조건으로 바꿔 주소에 넣는다. 거래소마다 아이템 이름은 그 언어로 적어야 하고, 옵션 번호는 같다.
 // name 고유 아이템, type 베이스, cat 종류, r 등급, il 최소 아이템 레벨, rl 최소 요구 레벨, f 최소 수치, no 빼는 상태, s Dòng bắt buộc, n Có thì tốt(꺼진 채로 들어간다), x 있으면 빼는 옵션(제외 묶음). s, n, x 의 번호에 점이 있으면 그대로 쓴다.
-// s 와 n 은 [옵션 번호, 최소 수치]. 모두 능력치 필터 한 묶음에 한 줄씩 들어간다. 번호만 적으면 일반 옵션(explicit)이다. 분열, 훼손 옵션과 '숫자' 묶음은 디렉터가 말한 곳에만 쓴다(분열은 공속 장갑 제작 베이스).
+// s, n, x 는 [옵션 번호, 최소 수치, 최대 수치]. 최소가 없으면 null. 모두 능력치 필터 한 묶음에 한 줄씩 들어간다. 번호만 적으면 일반 옵션(explicit)이다. 분열, 훼손 옵션과 '숫자' 묶음은 디렉터가 말한 곳에만 쓴다(분열은 공속 장갑 제작 베이스).
 const LC='vi',SHOP={ko:'https://poe.kakaogames.com',en:'https://www.pathofexile.com',zh:'https://pathofexile.tw',ja:'https://jp.pathofexile.com',th:'https://th.pathofexile.com',vi:'https://www.pathofexile.com'};
-const trade=t=>{const c=A.clean,st=off=>([id,min])=>({id:/\./.test(id)?id:'explicit.stat_'+id,...(min!=null?{value:{min}}:{}),...(off?{disabled:true}:{})}),box=o=>({filters:Object.fromEntries(o)}),F={};
+const trade=t=>{const c=A.clean,st=off=>([id,min,max])=>({id:/\./.test(id)?id:'explicit.stat_'+id,...(min!=null||max!=null?{value:{...(min!=null?{min}:{}),...(max!=null?{max}:{})}}:{}),...(off?{disabled:true}:{})}),box=o=>({filters:Object.fromEntries(o)}),F={};
  if(t.cat||t.r||t.il)F.type_filters=box([['category',t.cat],['rarity',t.r],['ilvl',t.il]].filter(o=>o[1]).map(([k,v])=>[k,k=='ilvl'?{min:v}:{option:v}]));
  if(t.f)F.equipment_filters=box(Object.entries(t.f).map(([k,min])=>[k,{min}]));
  if(t.rl)F.req_filters=box([['lvl',{min:t.rl}]]);

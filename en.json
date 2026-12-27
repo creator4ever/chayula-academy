@@ -1695,5 +1695,12 @@
  "정신력 160을 무기마다 나눠 씁니다. 무기 1은 삼위일체, 무기 2는 전쟁 깃발, 얼음의 전령, 충전 제어를 켜고 나머지는 공통입니다. 스킬 창에서 스킬마다 I, II를 지정하세요": "Split your 160 Spirit between the two weapons. Weapon 1 runs Trinity. Weapon 2 runs War Banner, Herald of Ice and Charge Regulation. The rest are shared. Set I or II for each skill in the skill panel",
  "왕의 광분 우레걸음 최종본": "Chayula Fury of the King & Thunder Step Final Guide",
  "동결의 징표": "Freezing Mark",
- "저자본과 고자본 공통입니다. 아래 트리는 영상 캐릭터(97레벨)에서 튕겨내기 노드 하나를 뺀 것입니다. POB에서는 지금 선택된 '85lv' 트리를 보세요. 나머지 트리는 예전 것입니다.": "Shared by Low Budget and High Budget. The tree below is the level 97 character in the video, minus one Deflection passive. In the POB, look at the '85lv' tree, which is the one selected. The other trees are old."
+ "저자본과 고자본 공통입니다. 아래 트리는 영상 캐릭터(97레벨)에서 튕겨내기 노드 하나를 뺀 것입니다. POB에서는 지금 선택된 '85lv' 트리를 보세요. 나머지 트리는 예전 것입니다.": "Shared by Low Budget and High Budget. The tree below is the level 97 character in the video, minus one Deflection passive. In the POB, look at the '85lv' tree, which is the one selected. The other trees are old.",
+ "냉기 피해 #% 증가 (DESECRATED)": "#% increased Cold Damage (DESECRATED)",
+ "동결 축적 #% 증가 (DESECRATED)": "#% increased Freeze Buildup (DESECRATED)",
+ "근접 명중 시 격노 # 획득 (CRAFTED, 앞의 것과 둘 중 하나만)": "Gain # Rage on Melee Hit (CRAFTED, turn on only one of the two)",
+ "반경 내 주요 패시브 스킬이 근접 명중 시 격노 # 획득도 부여 (CRAFTED, 앞의 것과 둘 중 하나만)": "Notable Passive Skills in Radius also grant Gain # Rage on Melee Hit (CRAFTED, turn on only one of the two)",
+ "냉기 저항 60% 이상": "Cold Resistance 60% or higher",
+ "전체": "All",
+ "생명력 재생 속도 감폭 25% 이하": "25% or less \"less Life Regeneration Rate\""
 }
