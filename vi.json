@@ -1786,5 +1786,11 @@
  "고자본 세팅에서 더 버티도록 바꾼 세팅입니다. 고자본과 다른 곳에만 표시가 붙어 있습니다. 대신 투구의 효과 범위 20%와 반지의 생명력 흡수, 튕겨내기 일부가 빠집니다. 위의 수치는 두 POB를 비교한 것입니다.": "Đây là bộ Ngân sách cao được chỉnh để trụ tốt hơn. Chỉ những chỗ khác Ngân sách cao mới có nhãn. Đổi lại mất 20% Area of Effect ở mũ, Life Leech ở nhẫn và một phần Deflection. Số liệu ở trên so sánh hai POB.",
  "무기 1은 삼위일체, 무기 2는 전쟁 깃발, 마나 잔류물, 충전 제어를 켜고 나머지는 공통입니다. 스킬 창에서 스킬마다 I, II를 지정하세요": "Vũ khí 1 bật Trinity. Vũ khí 2 bật War Banner, Mana Remnants và Charge Regulation. Còn lại dùng chung. Đặt I hoặc II cho từng skill trong bảng skill",
  "받는 피해를 마나로 돌리는 노드를 찍은 트리입니다(97레벨). POB에서는 지금 선택된 트리를 보세요.": "Cây này lấy các passive chuyển sát thương sang Mana (cấp 97). Trong POB, hãy xem cây đang được chọn.",
- "13 / 퀄 20": "13 / quality 20"
+ "13 / 퀄 20": "13 / quality 20",
+ "고자본은 약점 찾기 자리에 찬란한 학살을 넣습니다. 적을 처치할 때마다 영광을 1 얻어 더 자주 쓸 수 있습니다.": "Ngân sách cao gắn Glorious Carnage thay cho Find Weakness. Mỗi lần giết quái nhận 1 Glory nên dùng được thường xuyên hơn.",
+ "고자본은 다레소의 열정으로 필요한 영광을 절반으로 줄이고, 찬란한 학살로 적을 처치할 때마다 영광을 1 얻습니다.": "Ngân sách cao dùng Daresso's Passion để giảm một nửa Glory cần dùng, và Glorious Carnage cho 1 Glory mỗi lần giết quái.",
+ "다레소의 열정, 찬란한 학살": "Daresso's Passion, Glorious Carnage",
+ "깃발에 필요한 영광이 절반으로 줄고, 적을 처치할 때마다 영광을 1 얻습니다.": "Giảm một nửa Glory mà banner cần, và nhận 1 Glory mỗi lần giết quái.",
+ "약점 찾기 자리에 넣습니다. 적을 처치할 때마다 영광을 1 얻습니다.": "Thay cho Find Weakness. Nhận 1 Glory mỗi lần giết quái.",
+ "혼의 춤에 디알라의 갈망과 명상 II, 전쟁 깃발에 다레소의 열정과 찬란한 학살, 걸어다니는 대재난에 찬란한 학살을 넣습니다.": "Gắn Dialla's Desire và Clarity II vào Ghost Dance, Daresso's Passion và Glorious Carnage vào War Banner, Glorious Carnage vào Walking Calamity."
 }

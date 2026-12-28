@@ -1786,5 +1786,11 @@
  "고자본 세팅에서 더 버티도록 바꾼 세팅입니다. 고자본과 다른 곳에만 표시가 붙어 있습니다. 대신 투구의 효과 범위 20%와 반지의 생명력 흡수, 튕겨내기 일부가 빠집니다. 위의 수치는 두 POB를 비교한 것입니다.": "This is the High Budget setup changed to survive more. Only the parts that differ from High Budget are marked. In return, you lose the 20% Area of Effect on the helmet, Life Leech on the ring and some Deflection. The numbers above compare the two POBs.",
  "무기 1은 삼위일체, 무기 2는 전쟁 깃발, 마나 잔류물, 충전 제어를 켜고 나머지는 공통입니다. 스킬 창에서 스킬마다 I, II를 지정하세요": "Weapon 1 runs Trinity. Weapon 2 runs War Banner, Mana Remnants and Charge Regulation. The rest are shared. Set I or II for each skill in the skill panel",
  "받는 피해를 마나로 돌리는 노드를 찍은 트리입니다(97레벨). POB에서는 지금 선택된 트리를 보세요.": "This tree takes the passives that move damage to Mana (level 97). In the POB, look at the tree that is selected.",
- "13 / 퀄 20": "13 / 20% quality"
+ "13 / 퀄 20": "13 / 20% quality",
+ "고자본은 약점 찾기 자리에 찬란한 학살을 넣습니다. 적을 처치할 때마다 영광을 1 얻어 더 자주 쓸 수 있습니다.": "On High Budget, Glorious Carnage replaces Find Weakness. You gain 1 Glory per kill, so you can use it more often.",
+ "고자본은 다레소의 열정으로 필요한 영광을 절반으로 줄이고, 찬란한 학살로 적을 처치할 때마다 영광을 1 얻습니다.": "On High Budget, Daresso's Passion halves the Glory it needs, and Glorious Carnage gives 1 Glory per kill.",
+ "다레소의 열정, 찬란한 학살": "Daresso's Passion, Glorious Carnage",
+ "깃발에 필요한 영광이 절반으로 줄고, 적을 처치할 때마다 영광을 1 얻습니다.": "Halves the Glory the banner needs, and gives 1 Glory per kill.",
+ "약점 찾기 자리에 넣습니다. 적을 처치할 때마다 영광을 1 얻습니다.": "Replaces Find Weakness. You gain 1 Glory per kill.",
+ "혼의 춤에 디알라의 갈망과 명상 II, 전쟁 깃발에 다레소의 열정과 찬란한 학살, 걸어다니는 대재난에 찬란한 학살을 넣습니다.": "Put Dialla's Desire and Clarity II in Ghost Dance, Daresso's Passion and Glorious Carnage in War Banner, and Glorious Carnage in Walking Calamity."
 }
