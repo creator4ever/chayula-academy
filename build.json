@@ -30,7 +30,8 @@
   ],
   "league": "Conquerors of Wraeclast",
   "ver": "v3",
-  "old": "v2"
+  "old": "v2",
+  "others": "https://poe.ninja/ko/poe2/builds/conquerorsofwraeclast?class=Acolyte+of+Chayula&items=Thunderstep%2CFury+of+the+King&skills=Wave+of+Frost"
  },
  "core": {
   "title": "이번 버전의 중점",
@@ -382,6 +383,7 @@
    "sum": "v2 때의 세팅",
    "label": "v2 세팅",
    "set": {
+    "others": "https://poe.ninja/ko/poe2/builds/conquerorsofwraeclast?class=Acolyte+of+Chayula&items=Thunderstep%2CFury+of+the+King&skills=Wave+of+Frost",
     "gear": {
      "staff": {
       "was": [
@@ -2203,6 +2205,7 @@
    "sum": "12월 23일 v1 세팅",
    "label": "v1 세팅",
    "set": {
+    "others": "https://poe.ninja/ko/poe2/builds/conquerorsofwraeclast?class=Acolyte+of+Chayula&items=Thunderstep%2CFury+of+the+King&skills=Wave+of+Frost",
     "pob": "https://poe.ninja/ko/poe2/pob/319eb",
     "pobRaw": "https://poe.ninja/poe2/pob/319eb",
     "facts": [
@@ -3897,6 +3900,7 @@
    "sum": "고자본 장비 설명이 자세한 영상",
    "label": "첫 가이드 세팅",
    "set": {
+    "others": "https://poe.ninja/ko/poe2/builds/conquerorsofwraeclast?class=Acolyte+of+Chayula&items=Thunderstep%2CFury+of+the+King&skills=Wave+of+Frost",
     "pob": "https://poe.ninja/ko/poe2/pob/31297",
     "pobRaw": "https://poe.ninja/poe2/pob/31297",
     "facts": [
